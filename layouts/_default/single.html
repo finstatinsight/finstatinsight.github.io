@@ -2,6 +2,10 @@
 
 {{ if or (eq .Section "post") (eq .Section "posts") }}
 
+<div class="reading-progress" aria-hidden="true">
+  <div class="reading-progress__bar"></div>
+</div>
+
 <div class="container">
   <div class="post-head">
 
@@ -15,7 +19,7 @@
     
       <h1 class="post__title">{{ .Title }}</h1>
 
-      {{ if .Site.Params.description }}
+      {{ if .Params.description }}
         <p class="post__description">{{ .Params.description }}</p>
       {{ end }}
     
@@ -26,7 +30,7 @@
           {{ range .Params.authors }}
             {{ with $.Site.GetPage "taxonomyTerm" (printf "authors/%s" (urlize .)) }}
               <a href="{{ .Permalink }}" class="post__author__image">
-                <img class="lazy" data-src="{{ .Params.image }}" alt="{{ .Params.name }}">
+                <img src="{{ .Params.image }}" alt="{{ .Params.name }}" loading="lazy" decoding="async">
               </a>
             {{ end }}
           {{ end }}
@@ -53,8 +57,10 @@
           </div>
           {{ end }}
           {{ end }}
-          <time class="post__date" datetime="{{ .Date.Format " 2006-01-02T15:04:05Z07:00" }}">{{ .Date.Format "2 Jan 2006"
-            }}</time>
+          <div class="post__date-row">
+            <time class="post__date" datetime="{{ .Date.Format "2006-01-02T15:04:05Z07:00" }}">{{ .Date.Format "2 Jan 2006" }}</time>
+            <span class="post__read-time">&bull; {{ .ReadingTime }} min read</span>
+          </div>
         </div>
       </div>
     
@@ -70,7 +76,7 @@
 
       {{ if .Params.image }}
       <div class="post-image">
-        <img class="lazy" data-src="{{ .Params.Image | absURL }}" alt="{{ .Title }}">
+        <img src="{{ .Params.Image | absURL }}" alt="{{ .Title }}" fetchpriority="high" decoding="async">
       </div>
       {{ end }}
       {{ end }}
@@ -81,6 +87,13 @@
 <!-- begin post -->
 <div class="container">
   <article class="post">
+    {{ partial "key-metrics.html" . }}
+    {{ if and (.TableOfContents) (gt (len .TableOfContents) 80) }}
+    <details class="post-toc">
+      <summary class="post-toc__title">Table of Contents</summary>
+      <div class="post-toc__body">{{ .TableOfContents }}</div>
+    </details>
+    {{ end }}
     <div class="post__content">
       {{ .Content }}
     </div>
@@ -97,7 +110,7 @@
         {{ range .Params.authors }}
           {{ with $.Site.GetPage "taxonomyTerm" (printf "authors/%s" (urlize .)) }}
             <a class="card-author__image" href="{{ .Permalink }}">
-              <img class="lazy" data-src="{{ .Params.image }}" alt="{{ .Params.name }}">
+              <img src="{{ .Params.image }}" alt="{{ .Params.name }}" loading="lazy" decoding="async">
             </a>
           {{ end }}
         {{ end }}
@@ -180,7 +193,7 @@
 
     {{ if .Params.image }}
     <div class="page-image">
-      <img class="lazy" data-src="{{ .Params.Image | absURL }}" alt="{{ .Title }}">
+      <img src="{{ .Params.Image | absURL }}" alt="{{ .Title }}" fetchpriority="high" decoding="async">
     </div>
     {{ end }}
 

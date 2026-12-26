@@ -11,6 +11,20 @@
           {{ if .Site.Params.hero.hero__description }}
             <p class="hero__description">{{ .Site.Params.hero.hero__description }}</p>
           {{ end }}
+          {{ if or .Site.Params.hero.hero__cta__text .Site.Params.bursacore_url }}
+          <div class="hero__actions">
+            {{ if .Site.Params.hero.hero__cta__text }}
+              <a href="{{ .Site.Params.hero.hero__cta__link | default "/posts/" | relURL }}" class="button hero__cta">
+                {{ .Site.Params.hero.hero__cta__text }} {{ partial "icon.html" "arrow-forward" }}
+              </a>
+            {{ end }}
+            {{ if .Site.Params.bursacore_url }}
+              <a href="{{ .Site.Params.bursacore_url }}" target="_blank" rel="noopener noreferrer" class="hero__secondary-cta">
+                Try BursaCore AI
+              </a>
+            {{ end }}
+          </div>
+          {{ end }}
         </div>
       </div>
     </div>

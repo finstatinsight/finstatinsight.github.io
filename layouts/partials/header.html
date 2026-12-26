@@ -7,27 +7,28 @@
         <div class="logo">
           <a class="logo__link" href="{{ .Site.BaseURL }}">
             {{ if .Site.Params.logo }}
-              <img class="logo__image" src="{{ .Site.BaseURL }}{{ .Site.Params.logo }}" alt="{{ .Site.Title }}">             
-                            
+              <img class="logo__image logo__image--light" src="{{ .Site.BaseURL }}{{ .Site.Params.logo }}" alt="{{ .Site.Title }}">
+              {{ if .Site.Params.logo_dark }}
+                <img class="logo__image logo__image--dark" src="{{ .Site.BaseURL }}{{ .Site.Params.logo_dark }}" alt="{{ .Site.Title }}">
+              {{ end }}
             {{ else }}
-                {{ .Site.Title }}
-              
+              {{ .Site.Title }}
             {{ end }}
           </a>
         </div>
 
-        <div class="hamburger">
+        <button type="button" class="hamburger" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="main-navigation">
           <div></div>
-        </div>
+        </button>
 
-        <nav class="main-nav" aria-label="Main menu">
+        <nav id="main-navigation" class="main-nav" aria-label="Main menu">
           <div class="main-nav__box">
             <ul class="nav__list list-reset">
 
-              {{ range.Site.Menus.main }}
+              {{ range .Site.Menus.main }}
               {{ if .HasChildren }}
               <li class="nav__item dropdown">
-                <span class="nav__link dropdown-toggle">{{ .Name }} <i class="ion ion-ios-arrow-down arrow-down"></i></span>
+                <button type="button" class="nav__link dropdown-toggle" aria-expanded="false">{{ .Name }} {{ partial "icon.html" "arrow-down" }}</button>
                 <div class="dropdown-menu">
                   {{ range .Children }}
                   <a href="{{if findRE `^#` .URL}}{{if not $.IsHome}}{{site.BaseURL | relLangURL}}{{end}}{{ .URL }}{{else}}{{.URL | relLangURL}}{{end}}"
@@ -47,25 +48,27 @@
 
           <div class="nav-button">
             {{ if eq .Site.Params.color_scheme "auto" }}
-            <div class="toggle-theme toggle-theme-js">
-              <div class="toggle-moon" title="Enable dark mode"><i class="ion ion-ios-moon"></i></div>
-              <div class="toggle-sun" title="Enable light mode"><i class="ion ion-ios-sunny"></i></div>
-            </div>
+            <button type="button" class="toggle-theme toggle-theme-js" aria-label="Toggle color theme" aria-pressed="false" title="Toggle dark/light mode">
+              <span class="toggle-moon" aria-hidden="true">{{ partial "icon.html" "moon" }}</span>
+              <span class="toggle-sun" aria-hidden="true">{{ partial "icon.html" "sun" }}</span>
+            </button>
             {{ else if eq .Site.Params.color_scheme "light" }}
-            <div class="toggle-theme theme-light">
-              <div class="toggle-sun" title="Light mode"><i class="ion ion-ios-sunny"></i></div>
+            <div class="toggle-theme theme-light" title="Light mode">
+              <span class="toggle-sun" aria-hidden="true">{{ partial "icon.html" "sun" }}</span>
             </div>
             {{ else if eq .Site.Params.color_scheme "dark" }}
-            <div class="toggle-theme theme-dark">
-              <div class="toggle-moon" title="Dark mode"><i class="ion ion-ios-moon"></i></div>
+            <div class="toggle-theme theme-dark" title="Dark mode">
+              <span class="toggle-moon" aria-hidden="true">{{ partial "icon.html" "moon" }}</span>
             </div>
             {{ else }}
-            <div class="toggle-theme toggle-theme-js">
-              <div class="toggle-moon" title="Enable dark mode"><i class="ion ion-ios-moon"></i></div>
-              <div class="toggle-sun" title="Enable light mode"><i class="ion ion-ios-sunny"></i></div>
-            </div>
+            <button type="button" class="toggle-theme toggle-theme-js" aria-label="Toggle color theme" aria-pressed="false" title="Toggle dark/light mode">
+              <span class="toggle-moon" aria-hidden="true">{{ partial "icon.html" "moon" }}</span>
+              <span class="toggle-sun" aria-hidden="true">{{ partial "icon.html" "sun" }}</span>
+            </button>
             {{ end }}
-            <i class="nav__icon icon__search ion ion-md-search"></i>
+            <button type="button" class="nav__icon icon__search" aria-label="Open search" aria-expanded="false">
+              {{ partial "icon.html" "search" }}
+            </button>
           </div>
 
         </nav>

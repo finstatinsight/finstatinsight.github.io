@@ -7,10 +7,10 @@
 
           <div class="section-author__image{{ if and (.Site.Params.author_section.author__section__big__image) (.Site.Params.author_section.author__section__small__image) }} two-author-images{{ end }}">
             {{ if .Site.Params.author_section.author__section__big__image }}
-              <img class="lazy author__big__image" data-src="{{ .Site.Params.author_section.author__section__big__image }}" alt="{{ .Site.Params.author_section.author__section__image__alt }}">
+              <img class="author__big__image" src="{{ .Site.Params.author_section.author__section__big__image }}" alt="{{ .Site.Params.author_section.author__section__image__alt }}" loading="lazy" decoding="async">
             {{ end }}
             {{ if .Site.Params.author_section.author__section__small__image }}
-              <img class="lazy author__small__image" data-src="{{ .Site.Params.author_section.author__section__small__image }}" alt="{{ .Site.Params.author_section.author__section__image__alt }}">
+              <img class="author__small__image" src="{{ .Site.Params.author_section.author__section__small__image }}" alt="{{ .Site.Params.author_section.author__section__image__alt }}" loading="lazy" decoding="async">
             {{ end }}
           </div>
 

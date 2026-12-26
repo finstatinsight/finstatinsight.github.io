@@ -8,15 +8,14 @@
           <div class="section__info">
             <div class="section__head">
               <h2 class="section__title">{{ .Site.Params.blog.blog__title | safeHTML }}</h2>
-              <a class="section__link" href="/posts">See all posts<i class="ion ion-md-arrow-forward"></i></a>
+              <a class="section__link" href="/posts">See all posts{{ partial "icon.html" "arrow-forward" }}</a>
             </div>
             {{ if .Site.Params.blog.blog__description }}
               <p class="section__description">{{ .Site.Params.blog.blog__description }}</p>
             {{ end }}
           </div>
           <div class="row">
-          {{ $paginator := .Paginate (where .Site.RegularPages "Type" "posts" | first 7 ) }}
-          {{ range $paginator.Pages }}
+          {{ range (where .Site.RegularPages "Type" "posts" | first 6) }}
             <div class="article col col-6 col-w-10 col-d-12">
               <div class="article__inner">
             
@@ -31,7 +30,7 @@
               
                   {{ if .Params.Image }}
                   <a class="article__image" href="{{ .RelPermalink }}">
-                    <img class="lazy" data-src="{{ .Params.Image | absURL }}" alt="{{ .Title }}">
+                    <img src="{{ .Params.Image | absURL }}" alt="{{ .Title }}" loading="lazy" decoding="async">
                   </a>
                   {{ end }}
                 </div>
@@ -60,7 +59,7 @@
                     {{ range .Params.authors }}
                       {{ with $.Site.GetPage "taxonomyTerm" (printf "authors/%s" (urlize .)) }}
                         <a href="{{ .Permalink }}" class="article__author__image">
-                          <img class="lazy" data-src="{{ .Params.image }}" alt="{{ .Params.name }}">
+                          <img src="{{ .Params.image }}" alt="{{ .Params.name }}" loading="lazy" decoding="async">
                         </a>
                       {{ end }}
                     {{ end }}

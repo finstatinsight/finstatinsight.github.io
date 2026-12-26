@@ -9,7 +9,7 @@
           <div class="section__info">
             <div class="section__head">
               <h2 class="section__title">{{ humanize .Site.Params.tag.tag | safeHTML }}</h2>
-              <a class="section__link" href="{{ "/tags/" | relLangURL }}{{ .Site.Params.tag.tag | urlize }}">See more<i class="ion ion-md-arrow-forward"></i></a>
+              <a class="section__link" href="{{ "/tags/" | relLangURL }}{{ .Site.Params.tag.tag | urlize }}">See more{{ partial "icon.html" "arrow-forward" }}</a>
             </div>
           </div>
           <div class="row">
@@ -28,7 +28,7 @@
               
                   {{ if .Params.Image }}
                   <a class="article__image" href="{{ .RelPermalink }}">
-                    <img class="lazy" data-src="{{ .Params.Image | absURL }}" alt="{{ .Title }}">
+                    <img src="{{ .Params.Image | absURL }}" alt="{{ .Title }}" loading="lazy" decoding="async">
                   </a>
                   {{ end }}
                 </div>
@@ -59,7 +59,7 @@
                     {{ range .Params.authors }}
                       {{ with $.Site.GetPage "taxonomyTerm" (printf "authors/%s" (urlize .)) }}
                         <a href="{{ .Permalink }}" class="article__author__image">
-                          <img class="lazy" data-src="{{ .Params.image }}" alt="{{ .Params.name }}">
+                          <img src="{{ .Params.image }}" alt="{{ .Params.name }}" loading="lazy" decoding="async">
                         </a>
                       {{ end }}
                     {{ end }}

@@ -25,9 +25,7 @@
       </div>
     </div>
   </div>
-  {{ if .Site.Params.mailchimp.mailchimp__background__image }}
-    <div class="subscribe__bg lazy" data-bg="{{.Site.Params.mailchimp.mailchimp__background__image}}"></div>
-  {{ end }}
+  <div class="subscribe__bg" aria-hidden="true"></div>
 </div>
 <!-- end subscribe -->
 {{ end }}

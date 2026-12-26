@@ -1,7 +1,10 @@
 /* Color Scheme */
 
 :root {
-  --brand-color: #a56f29;
+  --brand-color: #0f766e;
+  --brand-color-hover: #0d5e58;
+  --cta-color: #d97706;
+  --cta-color-hover: #b45309;
   --white: #fff;
   --light-gray: #f0f0f0;
   --light-blue: #f3f7ff;
@@ -38,7 +41,10 @@
 }
 
 :root[dark] {
-  --brand-color: #a56f29;
+  --brand-color: #2dd4bf;
+  --brand-color-hover: #5eead4;
+  --cta-color: #d97706;
+  --cta-color-hover: #b45309;
   --white: #fff;
   --light-gray: #f0f0f0;
   --gray: #bdbdbd;

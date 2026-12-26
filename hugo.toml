@@ -78,7 +78,7 @@ googleAnalytics = "G-V7F258G3QK" # Add your identifier. For example UA-99631805-
   logo_dark = "images/finstatinsight-logo-90-white.png" # You can add own logo. For example "/images/logo.png".
   description = "FinStatInsight.com unlock insight on the Malaysia companies financial statements to get better clarity on the company fundamental, inform clear informations on its numbers to give empowered financial investment making."
   color_scheme = "auto" # You can choose three modes auto, light, and dark. By default, the auto mode is set, which means the user can choose the light or dark mode themself.
-  custom_css = ["css/custom.css"]
+  og_image = "images/finstatinsight-logo-90.png"
   bursacore_url = "https://bursacore.com"
 
   #-------------------------------
@@ -88,6 +88,8 @@ googleAnalytics = "G-V7F258G3QK" # Add your identifier. For example UA-99631805-
     hero__title = "Clarity in Numbers, Confidence in Market Investment Decision"
     hero__description = "FinStatInsight bring financial statements to life, offering clear insights through company fundamentals analysis. Navigate the markets with confidence, leveraging our expertise for financial clarity and better investment strategies."
     hero__image = "" # You can add hero image. For example "/images/06.jpg"
+    hero__cta__text = "Explore Latest Analyses"
+    hero__cta__link = "/posts/"
 
 
   #-------------------------------
@@ -108,7 +110,7 @@ googleAnalytics = "G-V7F258G3QK" # Add your identifier. For example UA-99631805-
     aurhor__section__button__link = "/comprehensive-financial-report"
     author__section__big__image = "/images/pages/vector-financial-dashboard-matrix.jpg"
     author__section__small__image = "/images/pages/excel-financial-dashboard-chart.jpg"
-    author__section__image__alt = "Alena Curtis"
+    author__section__image__alt = "FinStatInsight financial dashboard and analysis charts"
 
   # Newsletter
   [params.mailchimp]
@@ -118,7 +120,7 @@ googleAnalytics = "G-V7F258G3QK" # Add your identifier. For example UA-99631805-
     mailchimp__identifier = "https://finstatinsight.us21.list-manage.com/subscribe/post?u=33fb82b6d2e938939aad92fbe&amp;id=1e7b6cd331&amp;f_id=00e0ece6f0" # Add your MailChimp form identifier. For example - gmail.us21.list-manage.com/subscribe/post?u=8aeb9c31a5c97a3a5f9ff2740&amp;id=0e31fd7793&amp
     mailchimp__input__text = "Your email address"
     mailchimp__button__text = "Subscribe"
-    mailchimp__background__image = "https://via.placeholder.com/1920x1080"
+    mailchimp__background__image = ""
 
 
   #-------------------------------

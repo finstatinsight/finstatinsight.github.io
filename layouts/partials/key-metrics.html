@@ -1,0 +1,33 @@
+{{- $code := .Params.stock_code -}}
+{{- $ticker := .Params.ticker -}}
+{{- $company := .Params.company_name -}}
+{{- $slug := .Params.bursacore_slug -}}
+{{- $metrics := .Params.metrics -}}
+{{- $baseUrl := .Site.Params.bursacore_url | default "https://bursacore.com" | strings.TrimRight "/" -}}
+{{- if or $code $ticker $company $metrics -}}
+<aside class="key-metrics" aria-label="Company Financial Snapshot">
+  <div class="key-metrics__header">
+    <div class="key-metrics__identity">
+      {{ if $ticker }}<span class="key-metrics__ticker">{{ upper $ticker }}</span>{{ end }}
+      {{ if $code }}<span class="key-metrics__code">Bursa: {{ $code }}</span>{{ end }}
+      {{ if $company }}<span class="key-metrics__company">{{ $company }}</span>{{ end }}
+    </div>
+    {{ if $slug }}
+    <a href="{{ printf "%s/stock/%s" $baseUrl $slug }}" target="_blank" rel="noopener noreferrer" class="key-metrics__link">
+      Live BursaCore Data {{ partial "icon.html" "arrow-forward" }}
+    </a>
+    {{ end }}
+  </div>
+
+  {{ with $metrics }}
+  <dl class="key-metrics__grid">
+    {{ with .period }}<div class="key-metrics__item"><dt>Period</dt><dd>{{ . }}</dd></div>{{ end }}
+    {{ with .revenue }}<div class="key-metrics__item"><dt>Revenue</dt><dd>{{ . }}</dd></div>{{ end }}
+    {{ with .net_profit }}<div class="key-metrics__item"><dt>Net Profit</dt><dd>{{ . }}</dd></div>{{ end }}
+    {{ with .eps }}<div class="key-metrics__item"><dt>EPS</dt><dd>{{ . }}</dd></div>{{ end }}
+    {{ with .gearing }}<div class="key-metrics__item"><dt>Gearing</dt><dd>{{ . }}</dd></div>{{ end }}
+    {{ with .dividend_yield }}<div class="key-metrics__item"><dt>Div. Yield</dt><dd>{{ . }}</dd></div>{{ end }}
+  </dl>
+  {{ end }}
+</aside>
+{{- end -}}
