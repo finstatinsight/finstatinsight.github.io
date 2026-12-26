@@ -7,8 +7,11 @@ image: '/posts/gamuda-berhad-q1-fy2026-review/Gamuda-Berhad-Q1-FY2026-Performanc
 tags: [Gamuda Berhad, FY2025,2026-Q1, Main Market,Property]
 tags_color: '#a0611aff'
 layout: post
+stock_code: "5398"
+ticker: "GAMUDA"
+company_name: "Gamuda Berhad"
+bursacore_slug: "5398-gamuda"
 ---
-
 # Gamuda Berhad (5398) Q1 FY2026 Review: A Construction Giant in Expansion Mode
 
 **Date:** December 10, 2025  
@@ -95,6 +98,8 @@ The company is generating significantly more cash from operations than it did la
 However, investors should note the company's "Growth Phase" status. Management is reinvesting heavily (see Section 6). Usually, when a company spends billions on expansion, dividend growth might be capped in the short term to preserve cash.
 
 ---
+
+{{< bursacore_promo >}}
 
 ## 5. Balance Sheet & Financial Health: Under the Hood
 

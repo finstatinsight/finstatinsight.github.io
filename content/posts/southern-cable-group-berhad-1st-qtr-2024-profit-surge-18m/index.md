@@ -6,6 +6,10 @@ authors: [chan]
 image: '/posts/southern-cable-group-berhad-1st-qtr-2024-profit-surge-18m/cable-wire-industrial-plant.webp'
 tags:  [Southern Cable Group Berhad,Industrial Material, 2024-Q1,Main Market,IPO-2023]
 tags_color: '#EBCB9E'
+stock_code: "0225"
+ticker: "SCGBHD"
+company_name: "Southern Cable Group Berhad"
+bursacore_slug: "0225-scgbhd"
 ---
 ### Southern Cable Group Berhad Q1-2024 Summary
 In the quarter ending March 31, 2024, the Group's revenue rose to RM312.03 million, up from RM240.93 million in the same quarter last year, marking a 29.51% increase.
@@ -81,6 +85,8 @@ Southern Cable Group Berhad has shown strong financial performance with continuo
 ![Southern Cable Group Gross and Net Margin Chart Trends](southern-cable-q1-2024-gross-net-profit-ratio.webp)
 
 {{< getreport companyname="Southern Cable Group Berhad" >}}
+
+{{< bursacore_promo >}}
 
 ### Prospect Summaries
 

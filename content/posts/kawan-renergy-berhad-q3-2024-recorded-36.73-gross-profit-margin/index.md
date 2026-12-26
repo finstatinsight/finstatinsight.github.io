@@ -6,8 +6,11 @@ authors: [chan]
 image: '/posts/kawan-renergy-berhad-q3-2024-recorded-36.73-gross-profit-margin/vessel-ship-oil-and-gas-sea.webp'
 tags:  [Kawan Renergy Berhad Berhad, 2024-Q3,ACE Market,Industrial Material,IPO-2024]
 tags_color: '#98b0c4'
+stock_code: "0307"
+ticker: "KENERGY"
+company_name: "Kawan Renergy Berhad"
+bursacore_slug: "0307-kenergy"
 ---
-
 ### Key Developments in Q3 2024 for Kawan Renergy Berhad
 These are the key summary highlights noteworthy events and changes within Kawan Renergy Berhad during the third quarter of 2024, ending July 31, 2024.
 
@@ -57,6 +60,8 @@ Kawan Renergy Berhad is actively pursuing business expansion and diversification
 
 #### Industry Outlook
 The industrial process equipment and biogas industries in Malaysia are experiencing favorable growth, driven by increasing FDI inflows, economic growth, and government initiatives supporting renewable energy. This positive industry outlook contributes to the growth potential of Kawan Renergy Berhad.
+
+{{< bursacore_promo >}}
 
 ### Prospect & Order Book
 As of July 31, 2024, Kawan Renergy Berhad has a healthy order book totaling RM 130.5 million. This substantial order book indicates a positive outlook for the company's future revenue and growth prospects.

@@ -7,8 +7,11 @@ image: '/posts/teck-guan-perdana-berhad-q3-2027-review/Teck-Guan-Perdana-Berhad-
 tags: [Teck Guan Perdana Berhad, TECGUAN, 2027-Q3, Plantation, Main Market]
 tags_color: '#a0611aff'
 layout: post
+stock_code: "7439"
+ticker: "TECGUAN"
+company_name: "Teck Guan Perdana Berhad"
+bursacore_slug: "7439-tecguan"
 ---
-
 # Teck Guan Perdana Q3 Net Profit Slips 2% on Lower Palm Prices, But RM46.92 Million Cash Outflow Raises Working-Capital Question
 
 KUALA LUMPUR: Teck Guan Perdana Berhad (KL:7439) reported Q3 2027 revenue of RM125.68 million and net profit of RM6.00 million for the quarter ended Oct 31, 2026. Sales fell 18% from RM153.62 million a year earlier, mainly on lower selling prices, while basic earnings per share stood at 14.96 sen for the period.
@@ -32,6 +35,8 @@ Inventory is the largest visible pressure point. Stock rose RM38.47 million quar
 The balance sheet nevertheless provides a solvency cushion. Cash and bank balances were RM31.21 million against bank borrowings of RM2.39 million, comprising RM1.93 million short term and RM0.46 million long term. That leaves net cash of RM28.82 million. Including RM4.62 million of lease liabilities, total borrowings were RM7.005 million and the lease-adjusted net cash cushion narrowed to RM3.88 million. Total liabilities were RM52.45 million against shareholders' equity of RM167.73 million and total assets of RM220.18 million.
 
 The immediate issue is cash conversion, not refinancing risk. The reported net cash position buys time, but another outflow on the Q3 scale would consume much of the remaining lease-adjusted buffer.
+
+{{< bursacore_promo >}}
 
 ## Palm Oil Drives 97.7% of Nine-Month Segment Results While Cocoa Revenue Share Climbs
 

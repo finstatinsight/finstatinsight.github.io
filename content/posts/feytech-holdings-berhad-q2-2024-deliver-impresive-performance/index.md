@@ -6,8 +6,11 @@ authors: [chan]
 image: '/posts/feytech-holdings-berhad-q2-2024-deliver-impresive-performance/automotive-seats-and-covers-manufacture.webp'
 tags:  [Feytech Holdings Berhad, 2024-Q2,Main Market,Auto Parts,IPO-2024]
 tags_color: '#e92828'
+stock_code: "5322"
+ticker: "FEYTECH"
+company_name: "Feytech Holdings Berhad"
+bursacore_slug: "5322-feytech"
 ---
-
 **Feytech Holdings Berhad**, a leading manufacturer of automotive seats and covers in Malaysia, has announced strong financial results for the second quarter ended 30 June 2024. The company's revenue and profitability continue to be driven by the expansion of its manufacturing operations and the robust demand for its products.
 Here are some key highlights of Feytech's Q2 performance.
 
@@ -57,6 +60,8 @@ Below is table consists of last 3 quarters Profit & Loss Statements data.
 - **Share Capital:** Jumped from RM87.484 million in Q1 to RM199.263 million in Q2. This significant increase reflects the issuance of new shares during the IPO.
 - **Retained Earnings:** Grew from RM122.674 million in Q1 to RM139.196 million in Q2, indicating Feytech's profitability during this period.
 - **Net Asset Value (NAV) per Share:** Increased significantly from RM0.18 in Q1 to RM0.30 in Q2. The substantial influx of cash from the IPO is the primary driver of this increase.
+
+{{< bursacore_promo >}}
 
 ## Cash Flow Statement Insights
 

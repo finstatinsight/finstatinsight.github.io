@@ -7,8 +7,11 @@ image: '/posts/airasia-x-berhad-performance-review-for-q1-q3-2025/AirAsia-X-Berh
 tags: [AirAsia X Berhad, AAX, FY2025,2025-Q3, Main Market,Travel, Leisure & Hospitality]
 tags_color: '#db0000ff'
 layout: post
+stock_code: "5238"
+ticker: "AAX"
+company_name: "Airasia X Berhad"
+bursacore_slug: "5238-aax"
 ---
-
 # Flying Through Turbulence: A Deep Dive into AirAsia X’s Q1-Q3 2025 Performance
 
 **Date:** December 14, 2025  
@@ -72,6 +75,8 @@ This review breaks down the numbers to help you decide if AAX belongs in your po
 * **Future Outlook:** Dividends are unlikely to resume until the "Net Current Liability" position is fixed and the acquisition of Capital A’s aviation assets is digested. This is a *growth/restructuring* stock, not a *yield* stock.
 
 ---
+
+{{< bursacore_promo >}}
 
 ## 5. Balance Sheet & Financial Health: Safe, but Tight
 

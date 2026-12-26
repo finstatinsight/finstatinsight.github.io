@@ -1,0 +1,42 @@
+{{- $baseUrl := .Site.Params.bursacore_url | default "https://bursacore.com" | strings.TrimRight "/" -}}
+{{- $code := .Get "code" | default .Page.Params.stock_code | default "" -}}
+{{- $ticker := .Get "ticker" | default .Page.Params.ticker | default "" -}}
+{{- $company := .Get "company" | default .Page.Params.company_name | default "" -}}
+{{- $slug := .Get "slug" | default .Page.Params.bursacore_slug | default "" -}}
+{{- $targetUrl := $baseUrl -}}
+{{- if $slug -}}
+  {{- $targetUrl = printf "%s/stock/%s" $baseUrl $slug -}}
+{{- end -}}
+
+<aside class="bursacore-promo" aria-label="BursaCore AI Fundamental Intelligence">
+  <div class="bursacore-promo__inner">
+    <div class="bursacore-promo__text">
+      <span class="bursacore-promo__badge">BursaCore AI • Fundamental Intelligence</span>
+      <h4 class="bursacore-promo__title">
+        {{- if and $ticker $code $company -}}
+          {{ upper $ticker }} ({{ $code }}) {{ upper $company }} | Fundamental Intelligence | BursaCore AI
+        {{- else if $company -}}
+          {{ $company }} | Fundamental Intelligence | BursaCore AI
+        {{- else -}}
+          Bursa Malaysia Fundamental Intelligence | BursaCore AI
+        {{- end -}}
+      </h4>
+      <p class="bursacore-promo__desc">
+        {{- if $company -}}
+          Dive deeper into {{ $company }}’s multi-quarter financial statements, cash-flow quality, Note B1–B5 filings, and AI-assisted forensic Q&amp;A.
+        {{- else -}}
+          Explore multi-quarter Bursa Malaysia financial statements, cash-flow quality, Note B1–B5 filings, and AI-assisted forensic Q&amp;A.
+        {{- end -}}
+      </p>
+    </div>
+    <div class="bursacore-promo__action">
+      <a href="{{ $targetUrl }}" target="_blank" rel="noopener noreferrer" class="bursacore-promo__btn">
+        {{- if and $ticker $code -}}
+          Explore {{ upper $ticker }} ({{ $code }}) on BursaCore →
+        {{- else -}}
+          Explore on BursaCore AI →
+        {{- end -}}
+      </a>
+    </div>
+  </div>
+</aside>

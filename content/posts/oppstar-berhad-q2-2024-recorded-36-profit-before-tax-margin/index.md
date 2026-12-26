@@ -6,6 +6,10 @@ authors: [chan]
 image: '/posts/oppstar-berhad-q2-2024-recorded-36-profit-before-tax-margin/motherboard-ic-vector-image.jpg'
 tags:  [Oppstar Berhad, Semiconductors,0275, 2023-Q3,Ace Market,IPO-2023]
 tags_color: '#E36C14'
+stock_code: "0275"
+ticker: "OPPSTAR"
+company_name: "Oppstar Berhad"
+bursacore_slug: "0275-oppstar"
 ---
 ### Oppstar Berhad Q2-2024 Summary
 In the current quarter, **Oppstar Berhad** achieved a noteworthy revenue of around RM14.03 million, contributing to a robust financial period with a total revenue of RM29.71 million.
@@ -97,6 +101,8 @@ partners.
 In summary, the company's performance has been notably commendable, marked by gross profit margin above 40% and proft before tax margin above 35% every quarters.
 
 {{< getreport companyname="Oppstar Berhad" >}}
+
+{{< bursacore_promo >}}
 
 ### Growth Plan
 

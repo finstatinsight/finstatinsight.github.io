@@ -6,6 +6,10 @@ authors: [chan]
 image: '/posts/cengild-medical-berhad-q1-2024-revenue-growth-vs-preceding-quarter/nurse-inside-medical-center-building.jpg'
 tags:  [Cengild Medical Berhad, Healthcare,243, 2024-Q1]
 tags_color: '#a534bd'
+stock_code: "0243"
+ticker: "CENGILD"
+company_name: "Cengild Medical Berhad"
+bursacore_slug: "0243-cengild"
 ---
 ### Cengild Medical Berhad Q1-2024 Summary
 
@@ -102,6 +106,8 @@ In summary, the company experienced growth in revenue, effective cost management
 ***
 
 {{< getreport companyname="Cengild Medical Bhd" >}}
+
+{{< bursacore_promo >}}
 
 ### Growth Plan / Aquisitions
 Cengild Medical Berhad has plan to expand to other major cities in Malaysia in the future, but for now, they only have the one branch.

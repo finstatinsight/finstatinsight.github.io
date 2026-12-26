@@ -7,6 +7,10 @@ image: '/posts/perdana-petroleum-berhad-financial-analysis-for-the-nine-months-e
 tags: [Perdana Petroleum Berhad, FY2025,2025-Q3, Main Market,Energy]
 tags_color: '#e70f0fff'
 layout: post
+stock_code: "7108"
+ticker: "PERDANA"
+company_name: "Perdana Petroleum Berhad"
+bursacore_slug: "7108-perdana"
 ---
 # ⚓ Perdana Petroleum Berhad: Financial Performance and Strategic Positioning (YTD Q3 2025)
 
@@ -92,6 +96,8 @@ The reported Profit Before Tax (PBT) for Q3 was RM55.5 million. Normalizing this
 The **Normalized Operating PBT of RM45.6 million** provides a clearer picture of the earnings power generated purely by core business activities (chartering and services) during the quarter. While this normalized figure is lower than the reported PBT, it still represents a substantial improvement over the Q2 normalized figure (RM41.3 million PBT - RM19.6 million Forex Gain = RM21.7 million normalized PBT), confirming the continued and accelerating strength of the Group's operational recovery in Q3.
 
 ---
+
+{{< bursacore_promo >}}
 
 ## 3. Analysis of Key Performance Drivers
 

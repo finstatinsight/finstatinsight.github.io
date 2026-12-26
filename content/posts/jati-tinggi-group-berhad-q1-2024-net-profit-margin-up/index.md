@@ -6,6 +6,10 @@ authors: [chan]
 image: '/posts/jati-tinggi-group-berhad-q1-2024-net-profit-margin-up/electrical-tower-cable-on-street.jpg'
 tags:  [Jati Tinggi Group Berhad, 2024-Q1,ACE Market,Construction,IPO-2023]
 tags_color: '#98b0c4'
+stock_code: "0292"
+ticker: "JTGROUP"
+company_name: "Jati Tinggi Group Berhad"
+bursacore_slug: "0292-jtgroup"
 ---
 ### Jati Tinggi Group Berhad Q1-2024 Summary
 In the quarter ending February 29, 2024, the Group's revenue decrease to RM29.01 million, down from RM35.99 million in the preceding quarter ended November 30, 2024. The revenue decline aligns with the construction activities and progress of the Group’s ongoing projects as below:
@@ -43,6 +47,7 @@ Jati Tinggi Holding Sdn Bhd has secured a contract worth RM22.06 million. The pr
 - Contract commencement: May 31, 2024
 - Completion period: One year.
 
+{{< bursacore_promo >}}
 
 ### Latest 3 Quarters Profit & Loss Statements Analysis
 

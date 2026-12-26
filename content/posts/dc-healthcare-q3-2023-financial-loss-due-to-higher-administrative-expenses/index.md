@@ -6,6 +6,10 @@ authors: [chan]
 image: '/posts/dc-healthcare-q3-2023-financial-loss-due-to-higher-administrative-expenses/woman_is_on_aesthetic_treatment.jpg'
 tags:  [DC Healthcare Holdings Berhad, Healthcare,0283, 2023-Q3, Ace Market]
 tags_color: '#a534bd'
+stock_code: "0283"
+ticker: "DCHCARE"
+company_name: "Dc Healthcare Holdings Berhad"
+bursacore_slug: "0283-dchcare"
 ---
 ### Q3-2023 Summary
 **Revenue:** The Group reported a revenue of RM15.52 million for the current financial quarter, with a significant focus on aesthetic services, contributing approximately 84.28% of the total revenue.
@@ -91,6 +95,8 @@ of our competitive strengths.
 ***
 
 {{< getreport companyname="DC Healthcare" >}}
+
+{{< bursacore_promo >}}
 
 ### Growth Plan / Aquisitions of I Bella Sdn Bhd
 

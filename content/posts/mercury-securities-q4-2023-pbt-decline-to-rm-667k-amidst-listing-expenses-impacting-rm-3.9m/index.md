@@ -6,6 +6,10 @@ authors: [chan]
 image: '/posts/mercury-securities-q4-2023-pbt-decline-to-rm-667k-amidst-listing-expenses-impacting-rm-3.9m/stockbroker-looked-at-shares-dashboard.jpg'
 tags:  [Mercury Securities Group Berhad, Others Financials,285, 2023-Q4,IPO-2023]
 tags_color: '#598c58'
+stock_code: "0285"
+ticker: "MERSEC"
+company_name: "Mercury Securities Group Berhad"
+bursacore_slug: "0285-mersec"
 ---
 ### Mercury Securities Berhad Q4-2023 Summary
 
@@ -108,6 +112,8 @@ an improving labour market
 ***
 
 {{< getreport companyname="Mercury Securities Group" >}}
+
+{{< bursacore_promo >}}
 
 ### Group Prospects
 The Group is committed to unwavering resolve, persisting in its pursuit of revenue growth while strategically optimizing operational costs. This commitment involves a multifaceted approach:

@@ -7,8 +7,11 @@ image: '/posts/ecoworld-fy2025-record-breaking/EcoWorld-FY2025-Record-Breaking-S
 tags: [EcoWorld Berhad, FY2025,2025-Q4, Main Market,Property]
 tags_color: '#1f8316ff'
 layout: post
+stock_code: "8206"
+ticker: "ECOWLD"
+company_name: "Eco World Development Group Berhad"
+bursacore_slug: "8206-ecowld"
 ---
-
 # The Financial Blueprint: Unpacking EcoWorld’s Record-Breaking FY2025
 
 **Date:** December 10, 2025  
@@ -102,6 +105,8 @@ Beginners often chase the highest percentage yield, but smart investors look for
 * **Consistency:** The company has established a track record of rewarding shareholders. The shift toward recurring income (renting out data centers) suggests that future dividends could become even more stable and predictable, rather than fluctuating with property sales cycles.
 
 ---
+
+{{< bursacore_promo >}}
 
 ## 5. Balance Sheet & Financial Health
 ### The Health Check: Assets, Liabilities, and Solvency

@@ -7,6 +7,10 @@ image: '/posts/autocount-dotcom-berhad-fy2025-performance-review-for-the-first-t
 tags: [Autocount Dotcom Berhad, FY2025,2025-Q3, Software, ACE Market]
 tags_color: '#EBCB9E'
 layout: post
+stock_code: "0276"
+ticker: "ADB"
+company_name: "Autocount Dotcom Berhad"
+bursacore_slug: "0276-adb"
 ---
 ### Autocount Dotcom Berhad FY2025 Summary
 Autocount Dotcom Berhad reported strong results in the first nine months of FY2025.  
@@ -49,6 +53,8 @@ The growth was powered by the **financial management software distribution segme
 | Singapore | 4,715 | <span style="color:#03A9F4">7.69%</span> |
 | Others | 655 | <span style="color:#9C27B0">1.06%</span> |
 | **Total** | 61,382 | 100.00% |
+
+{{< bursacore_promo >}}
 
 ### Financial Position & Cash Flow
 | Item | 30 Sep 2025 | 31 Dec 2024 | Change |

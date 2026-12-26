@@ -32,3 +32,82 @@
     font-style: italic;
     line-height: 1.5;
 }
+
+/* bursacore mid-article promo */
+.bursacore-promo {
+    margin: 28px 0;
+    padding: 20px 22px;
+    border: 1px solid rgba(15, 118, 110, 0.22);
+    border-left: 5px solid #0f766e;
+    border-radius: 12px;
+    background: linear-gradient(135deg, rgba(15, 118, 110, 0.05), rgba(37, 99, 235, 0.04));
+}
+
+.bursacore-promo__inner {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+}
+
+.bursacore-promo__text {
+    flex: 1 1 320px;
+}
+
+.bursacore-promo__badge {
+    display: inline-block;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: #0f766e;
+    margin-bottom: 6px;
+}
+
+.bursacore-promo__title {
+    margin: 0 0 6px 0;
+    font-size: 1.05rem;
+    line-height: 1.35;
+    font-weight: 700;
+}
+
+.bursacore-promo__desc {
+    margin: 0;
+    font-size: 0.92rem;
+    line-height: 1.5;
+    opacity: 0.85;
+}
+
+.bursacore-promo__action {
+    flex-shrink: 0;
+}
+
+.bursacore-promo__btn {
+    display: inline-block;
+    padding: 10px 18px;
+    border-radius: 8px;
+    background-color: #0f766e;
+    color: #ffffff !important;
+    font-size: 0.88rem;
+    font-weight: 700;
+    text-decoration: none !important;
+    transition: background-color 0.15s ease, transform 0.15s ease;
+}
+
+.bursacore-promo__btn:hover {
+    background-color: #0d5f59;
+    transform: translateY(-1px);
+}
+
+html.dark-mode .bursacore-promo,
+html[dark] .bursacore-promo {
+    border-color: rgba(45, 212, 191, 0.25);
+    border-left-color: #2dd4bf;
+    background: linear-gradient(135deg, rgba(15, 118, 110, 0.16), rgba(37, 99, 235, 0.1));
+}
+
+html.dark-mode .bursacore-promo__badge,
+html[dark] .bursacore-promo__badge {
+    color: #5eead4;
+}

@@ -79,6 +79,7 @@ googleAnalytics = "G-V7F258G3QK" # Add your identifier. For example UA-99631805-
   description = "FinStatInsight.com unlock insight on the Malaysia companies financial statements to get better clarity on the company fundamental, inform clear informations on its numbers to give empowered financial investment making."
   color_scheme = "auto" # You can choose three modes auto, light, and dark. By default, the auto mode is set, which means the user can choose the light or dark mode themself.
   custom_css = ["css/custom.css"]
+  bursacore_url = "https://bursacore.com"
 
   #-------------------------------
   # Hero Settings

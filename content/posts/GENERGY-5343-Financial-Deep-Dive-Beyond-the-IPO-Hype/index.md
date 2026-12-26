@@ -7,8 +7,11 @@ image: '/posts/genergy-5343-financial-deep-dive-beyond-the-ipo-hype/GENERGY-5343
 tags: [Wasco Greenergy Berhad, Genergy, FY2025,2025-Q3, Main Market,Renewable Energy]
 tags_color: '#1a9ba0ff'
 layout: post
+stock_code: "5343"
+ticker: "GENERGY"
+company_name: "Wasco Greenergy Berhad"
+bursacore_slug: "5343-genergy"
 ---
-
 # Is GENERGY’s Post-IPO Dip a Buying Opportunity? A Deep Dive into Q3 FY2025 Financials
 
 **Date:** December 13, 2025  
@@ -81,6 +84,8 @@ If you look at the 9-month total, Net Profit seems to have crashed from RM30.6M 
 * **Investor Note:** Do not buy this stock *now* expecting immediate quarterly checks. You are buying for capital appreciation (stock price going up). Dividends will likely come later once their recurring income streams (Asset Ownership) mature.
 
 ---
+
+{{< bursacore_promo >}}
 
 ## 5. Balance Sheet: Solvency & IPO Impact
 
