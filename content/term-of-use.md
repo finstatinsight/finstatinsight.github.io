@@ -6,19 +6,19 @@ image: '/images/pages/professional-man-looking-term-of-use-page.jpg'
 
 Welcome to FinStatInsight.com
 
-By accessing and using our website or **FinStatInsight Reporting Dashboard**, you agree to comply with and be bound by the following terms and conditions of use. Please read these Terms of Use carefully before using our website and service related to finance analysis and compancy fundamental analysis.
+By accessing and using our website ("FinStatInsight.com", referred to as the "Site"), you agree to comply with and be bound by the following terms and conditions of use. Please read these Terms of Use carefully before using our website and services related to financial analysis and company fundamental analysis.
 
 ## 1. Acceptance of Terms
 
-By accessing or using our website or **FinStatInsight Reporting Dashboard**, you acknowledge that you have read, understood, and agree to be bound by these Terms of Use. If you do not agree to these terms, please do not use our website and services.
+By accessing or using our Site, you acknowledge that you have read, understood, and agree to be bound by these Terms of Use. If you do not agree to these terms, please do not use our Site and services.
 
 ## 2. User Eligibility
 
-You must be at least 18 years old or have the legal capacity to enter into a contract to use our services. By using our website or **FinStatInsight Reporting Dashboard**, you represent and warrant that you meet these eligibility requirements.
+You must be at least 18 years old or have the legal capacity to enter into a contract to use our services. By using our Site, you represent and warrant that you meet these eligibility requirements.
 
 ## 3. Use of Content
 
-All content provided on our website and **FinStatInsight Reporting Dashboard**, including but not limited to articles, analyses, graphics, and other materials, is for informational purposes only. It does not constitute financial advice, and you should not rely solely on this information when making financial decisions. We are not responsible for any actions taken based on the content provided.
+All content provided on our Site, including but not limited to articles, analyses, graphics, and other materials, is for informational purposes only. It does not constitute financial advice, and you should not rely solely on this information when making financial decisions. We are not responsible for any actions taken based on the content provided.
 
 ## 4. Financial Risks
 
@@ -26,11 +26,13 @@ Investing in the stock market involves risks, and past performance is not indica
 
 ## 5. User Conduct
 
-You agree to use our website and **FinStatInsight Reporting Dashboard** in a manner consistent with all applicable laws and regulations. You will not engage in any activity that could harm, disable, overburden, or impair our website or interfere with any other user's access to our services.
+You agree to use our Site in a manner consistent with all applicable laws and regulations. You will not engage in any activity that could harm, disable, overburden, or impair our website or interfere with any other user's access to our services.
 
-## 6. Account Registration
+## 6. External Partner Platform (BursaCore.com)
 
-Certain features of our service, website and **FinStatInsight Reporting Dashboard** may require you to register an account. You are responsible for maintaining the confidentiality of your account information and for all activities that occur under your account. Notify us immediately of any unauthorized use of your account.
+FinStatInsight.com no longer provides or hosts its own reporting dashboard feature. Instead, the Site features promotional links, banners, and references directing users to **[BursaCore.com](https://bursacore.com)**, a separate partner platform promoted by FinStatInsight that offers an interactive stock workspace and AI fundamental intelligence tools.
+
+Any account registration, interactive tools, data, or services you access on BursaCore.com are governed by BursaCore.com's own Terms of Use, Privacy Policy, and disclaimers. Your use of BursaCore.com or any other linked external website is at your own discretion and risk.
 
 ## 7. Termination of Access
 

@@ -1,5 +1,8 @@
 ---
 title: About
+url: /about/
+aliases:
+  - /about-finstatinsight/
 image: '/images/pages/excel-financial-dashboard-chart.jpg'
 ---
 # Welcome to FinStatInsight.com
@@ -19,6 +22,10 @@ Driven by an unwavering passion for analysis, we navigate the labyrinth of finan
 ### Beyond Numbers
 
 While financial statements serve as the cornerstone of our analysis, we also explore market sentiments and emerging trends. Our approach extends beyond the numbers, considering qualitative aspects that often sway investment decisions. By capturing the pulse of the market, we empower you to navigate with confidence.
+
+### Interactive Stock Workspace & Partner Platform
+
+To go beyond static articles, FinStatInsight promotes **[BursaCore.com](https://bursacore.com)**, a separate partner platform offering an interactive stock workspace and AI fundamental intelligence for Bursa Malaysia companies—helping investors explore multi-period financial trends, cash-flow health, valuation, and AI filing Q&A.
 
 ### Join the Insight Journey
 
