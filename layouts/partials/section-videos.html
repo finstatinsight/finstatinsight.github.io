@@ -8,7 +8,7 @@
           <div class="section__info">
             <div class="section__head">
               <h2 class="section__title">{{ .Site.Params.videos.videos__title | safeHTML }}</h2>
-              <a class="section__link" href="/videos">More videos<i class="ion ion-md-arrow-forward"></i></a>
+              <a class="section__link" href="/videos">More videos{{ partial "icon.html" "arrow-forward" }}</a>
             </div>
             {{ if .Site.Params.videos.videos__description }}
               <p class="section__description">{{ .Site.Params.videos.videos__description }}</p>
