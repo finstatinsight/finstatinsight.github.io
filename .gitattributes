@@ -1,0 +1,13 @@
+* text=auto
+
+# Keep LF for source and Hugo-generated web files to avoid CRLF warnings on Windows
+*.html text eol=lf
+*.xml text eol=lf
+*.css text eol=lf
+*.scss text eol=lf
+*.js text eol=lf
+*.json text eol=lf
+*.md text eol=lf
+*.toml text eol=lf
+resources/** text eol=lf
+public/** text eol=lf
