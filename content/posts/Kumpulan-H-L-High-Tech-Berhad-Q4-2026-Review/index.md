@@ -1,7 +1,7 @@
 ---
 title: "Kumpulan H & L High-Tech Berhad (7033) Q4 2026 Financial Review"
 description: "Kumpulan H & L High-Tech Berhad recorded RM2.92 million net profit for the quarter ended 31 Oct 2026, up from last quarter. The company generated RM10."
-date: 2026-12-26 17:14:00 +0800
+date: 2026-12-24 19:26:00 +0800
 authors: [chan]
 image: '/posts/kumpulan-h-l-high-tech-berhad-q4-2026-review/Kumpulan-H-L-High-Tech-Berhad-Q4-2026-Highlight-SQ.webp'
 tags: [Kumpulan H & L High-Tech Berhad, HIGHTEC, 2026-Q4, Corporate, Main Market]
