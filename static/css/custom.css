@@ -81,6 +81,33 @@
 
 .bursacore-promo__action {
     flex-shrink: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 6px;
+}
+
+.bursacore-promo__pills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 12px;
+}
+
+.bursacore-promo__pill {
+    display: inline-block;
+    padding: 3px 10px;
+    border-radius: 999px;
+    font-size: 0.76rem;
+    font-weight: 600;
+    background: rgba(15, 118, 110, 0.1);
+    color: #0f766e;
+    border: 1px solid rgba(15, 118, 110, 0.18);
+}
+
+.bursacore-promo__sub {
+    font-size: 0.74rem;
+    opacity: 0.72;
 }
 
 .bursacore-promo__btn {
@@ -108,6 +135,8 @@ html[dark] .bursacore-promo {
 }
 
 html.dark-mode .bursacore-promo__badge,
-html[dark] .bursacore-promo__badge {
+html[dark] .bursacore-promo__badge,
+html.dark-mode .bursacore-promo__pill,
+html[dark] .bursacore-promo__pill {
     color: #5eead4;
 }

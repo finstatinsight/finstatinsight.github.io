@@ -11,32 +11,38 @@
 <aside class="bursacore-promo" aria-label="BursaCore AI Fundamental Intelligence">
   <div class="bursacore-promo__inner">
     <div class="bursacore-promo__text">
-      <span class="bursacore-promo__badge">BursaCore AI • Fundamental Intelligence</span>
+      <span class="bursacore-promo__badge">Free Interactive Stock Workspace • BursaCore AI</span>
       <h4 class="bursacore-promo__title">
-        {{- if and $ticker $code $company -}}
-          {{ upper $ticker }} ({{ $code }}) {{ upper $company }} | Fundamental Intelligence | BursaCore AI
+        {{- if and $ticker $code -}}
+          See {{ upper $ticker }} ({{ $code }})’s Full Historical Financials &amp; Cash-Flow Health
         {{- else if $company -}}
-          {{ $company }} | Fundamental Intelligence | BursaCore AI
+          See {{ $company }}’s Full Historical Financials &amp; Cash-Flow Health
         {{- else -}}
-          Bursa Malaysia Fundamental Intelligence | BursaCore AI
+          See Full Bursa Malaysia Historical Financials &amp; Cash-Flow Health
         {{- end -}}
       </h4>
       <p class="bursacore-promo__desc">
         {{- if $company -}}
-          Dive deeper into {{ $company }}’s multi-quarter financial statements, cash-flow quality, Note B1–B5 filings, and AI-assisted forensic Q&amp;A.
+          Don’t stop at one quarter. Track {{ $company }}’s revenue, margin, and balance-sheet trends across filings—and ask BursaCore AI analyst directly.
         {{- else -}}
-          Explore multi-quarter Bursa Malaysia financial statements, cash-flow quality, Note B1–B5 filings, and AI-assisted forensic Q&amp;A.
+          Don’t stop at one quarter. Track multi-period revenue, margin, and balance-sheet trends across Bursa filings—and ask BursaCore AI analyst directly.
         {{- end -}}
       </p>
+      <div class="bursacore-promo__pills">
+        <span class="bursacore-promo__pill">📊 Multi-Period Trends</span>
+        <span class="bursacore-promo__pill">💧 Cash Flow &amp; Debt Check</span>
+        <span class="bursacore-promo__pill">🤖 AI Filing Q&amp;A</span>
+      </div>
     </div>
     <div class="bursacore-promo__action">
       <a href="{{ $targetUrl }}" target="_blank" rel="noopener noreferrer" class="bursacore-promo__btn">
         {{- if and $ticker $code -}}
-          Explore {{ upper $ticker }} ({{ $code }}) on BursaCore →
+          Open {{ upper $ticker }} ({{ $code }}) Dashboard →
         {{- else -}}
-          Explore on BursaCore AI →
+          Open BursaCore AI Dashboard →
         {{- end -}}
       </a>
+      <span class="bursacore-promo__sub">Free • Instant access to live Bursa filings</span>
     </div>
   </div>
 </aside>
