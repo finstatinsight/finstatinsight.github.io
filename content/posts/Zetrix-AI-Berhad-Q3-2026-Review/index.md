@@ -1,7 +1,7 @@
 ---
 title: "Zetrix AI Berhad (0138) Q3 2026 Financial Review"
 description: "Zetrix AI Berhad (KL:0138) recorded a Q3 FY2026 net profit attributable to shareholders of RM144.53 million on revenue of RM261."
-date: 2026-11-30 16:05:00 +0800
+date: 2026-11-30 16:21:00 +0800
 authors: [chan]
 image: '/posts/zetrix-ai-berhad-q3-2026-review/Zetrix-AI-Berhad-Q3-2026-Highlight-SQ.webp'
 tags: [Zetrix AI Berhad, ZETRIX, 2026-Q3, Tech, Main Market]
