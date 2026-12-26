@@ -112,15 +112,13 @@ googleAnalytics = "G-V7F258G3QK" # Add your identifier. For example UA-99631805-
     author__section__small__image = "/images/pages/excel-financial-dashboard-chart.jpg"
     author__section__image__alt = "FinStatInsight financial dashboard and analysis charts"
 
-  # Newsletter
-  [params.mailchimp]
+  # Bottom Platform CTA (replaces Mailchimp newsletter)
+  [params.bursacore_cta]
     enable = true
-    mailchimp__title = "Stay Updated"
-    mailchimp__description = "Receive regular updates on Malaysia companies financial statements to stay informed about the latest developments and trends."
-    mailchimp__identifier = "https://finstatinsight.us21.list-manage.com/subscribe/post?u=33fb82b6d2e938939aad92fbe&amp;id=1e7b6cd331&amp;f_id=00e0ece6f0" # Add your MailChimp form identifier. For example - gmail.us21.list-manage.com/subscribe/post?u=8aeb9c31a5c97a3a5f9ff2740&amp;id=0e31fd7793&amp
-    mailchimp__input__text = "Your email address"
-    mailchimp__button__text = "Subscribe"
-    mailchimp__background__image = ""
+    badge = "Free Interactive Stock Workspace • BursaCore AI"
+    title = "Go Beyond Static Articles"
+    description = "Ask Bursa AI Chat about any filing, screen Bursa Malaysia companies, and compare multi-year ratios live on BursaCore."
+    button_text = "Open BursaCore AI"
 
 
   #-------------------------------

@@ -1,31 +1,41 @@
-{{ if .Site.Params.mailchimp.enable }}
-<!-- begin subscribe -->
-<div class="subscribe animate">
+{{ if .Site.Params.bursacore_cta.enable }}
+{{- $cta := .Site.Params.bursacore_cta -}}
+{{- $bursaUrl := .Site.Params.bursacore_url | default "https://bursacore.com" -}}
+<!-- begin platform cta -->
+<section class="subscribe animate" aria-label="BursaCore AI Platform">
   <div class="container">
     <div class="row">
       <div class="col col-12">
         <div class="subscribe__inner">
           <div class="subscribe__content">
-          {{ if .Site.Params.mailchimp.mailchimp__title }}
-            <h3 class="subscribe__title">{{ .Site.Params.mailchimp.mailchimp__title }}</h3>
-          {{ end }}
-          {{ if .Site.Params.mailchimp.mailchimp__description }}
-            <p class="subscribe__description">{{ .Site.Params.mailchimp.mailchimp__description }}</p>
-          {{ end }}
+            {{ if $cta.badge }}
+              <span class="subscribe__badge">{{ $cta.badge }}</span>
+            {{ end }}
+            {{ if $cta.title }}
+              <h3 class="subscribe__title">{{ $cta.title }}</h3>
+            {{ end }}
+            {{ if $cta.description }}
+              <p class="subscribe__description">{{ $cta.description }}</p>
+            {{ end }}
           </div>
 
-          <form class="subscribe-form validate"
-            action="{{ if .Site.Params.mailchimp.mailchimp__identifier }}{{.Site.Params.mailchimp.mailchimp__identifier}}{{ else }}#{{ end }}"
-            method="POST" id="membedded-subscribe-form" name="membedded-subscribe-form" target="_blank" novalidate>
-            <label class="screen-reader-text" for="mce-EMAIL">Email address</label>
-            <input class="subscribe-email required email" id="mce-EMAIL" type="text" name="EMAIL" placeholder="{{ if .Site.Params.mailchimp.mailchimp__input__text }}{{ .Site.Params.mailchimp.mailchimp__input__text }}{{ else }}Email address{{ end }}">
-            <button class="button button--primary button--big subscribe-button" id="membedded-subscribe" type="submit" name="subscribe">{{ .Site.Params.mailchimp.mailchimp__button__text }}</button>
-          </form>
+          <div class="subscribe-cta-card">
+            <div class="subscribe-cta-card__pills">
+              <span class="subscribe-cta-card__pill">Multi-Period Financials</span>
+              <span class="subscribe-cta-card__pill">Cash Flow &amp; Debt</span>
+              <span class="subscribe-cta-card__pill">AI Filing Q&amp;A</span>
+            </div>
+            <div class="subscribe-cta-card__actions">
+              <a href="{{ $bursaUrl }}" target="_blank" rel="noopener noreferrer" class="button button--primary button--big subscribe-button">
+                {{ $cta.button_text | default "Open BursaCore AI" }} {{ partial "icon.html" "arrow-forward" }}
+              </a>
+            </div>
+          </div>
         </div>
       </div>
     </div>
   </div>
   <div class="subscribe__bg" aria-hidden="true"></div>
-</div>
-<!-- end subscribe -->
+</section>
+<!-- end platform cta -->
 {{ end }}
