@@ -23,10 +23,6 @@ The same pattern appears across nine months, with a different top-line signal. R
 
 Capital deployment remains modest. Nine-month capital expenditure was RM1.56 million, against RM1.45 million of depreciation for property, plant and equipment and RM1.94 million for right-of-use assets. This is low reinvestment relative to total depreciation, rather than an asset-light growth story. The immediate operational test is therefore whether current margins survive lower product prices, not whether the group can simply process more volume.
 
-![Teck Guan Perdana Berhad (7439) Q3 2027 Performance Highlights Infographic](Teck-Guan-Perdana-Berhad-Q3-2027-Highlight-SQ.webp)
-
----
-
 ## RM46.92 Million Q3 Cash Outflow Against RM6.00 Million Profit Tests Earnings Quality
 
 The period matching matters. Over nine months, Teck Guan generated accounting net profit of RM22.47 million but used RM22.03 million of operating cash, producing a RM44.50 million earnings-to-cash gap. Separately, the derived discrete Q3 operating cash outflow was RM46.92 million against RM6.00 million of quarterly net profit. Comparing the cumulative outflow with one quarter's earnings would understate the third-quarter deterioration.
@@ -58,3 +54,7 @@ The group also expects opportunities from biodiesel and renewable energy. Agains
 No dividend was declared for the quarter, and the filing records no dividend payment for the period-to-date. Over the next six months, investors will watch whether the inventory build unwinds, Q3's operating cash outflow reverses, palm-oil processing margins hold and cocoa improves its tiny profit contribution. The pace of capital expenditure and the lease-adjusted net cash position will also matter.
 
 Teck Guan earned RM22.47 million over nine months — and burned RM22.03 million in operating cash doing it. With RM46.92 million leaving in Q3 alone, the question is no longer whether the group is profitable; it is when that profit will be collected in cash.
+
+---
+
+{{< footerclaim >}}
