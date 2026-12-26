@@ -1,7 +1,7 @@
 ---
 title: "Teck Guan Perdana Berhad (7439) Q3 2027 Financial Review"
 description: "Teck Guan Perdana Berhad (KL:7439) reported Q3 2027 revenue of RM125.68 million and net profit of RM6.00 million for the quarter ended Oct 31, 2026."
-date: 2026-12-26 09:34:38 +0800
+date: 2026-12-23 09:57:00 +0800
 authors: [chan]
 image: '/posts/teck-guan-perdana-berhad-q3-2027-review/Teck-Guan-Perdana-Berhad-Q3-2027-Highlight-SQ.webp'
 tags: [Teck Guan Perdana Berhad, TECGUAN, 2027-Q3, Plantation, Main Market]
