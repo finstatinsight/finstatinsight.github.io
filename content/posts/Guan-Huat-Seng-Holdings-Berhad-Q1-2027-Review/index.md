@@ -1,7 +1,7 @@
 ---
 title: "Guan Huat Seng Holdings Berhad (0387) Q1 2027 Financial Review"
-description: "Guan Huat Seng Holdings Berhad (KL:0387) net profit for the quarter ended Oct 31, 2026 increased by 9.85% to RM1.66 million versus RM1.51 million a year ago."
-date: 2026-12-21 16:38:00 +0800
+description: "Guan Huat Seng Holdings Berhad (KL:0387) booked revenue of RM19.23 million and net profit of RM1.66 million for the first financial quarter ended Oct 31, 2026."
+date: 2027-01-01 20:09:00 +0800
 authors: [chan]
 image: '/posts/guan-huat-seng-holdings-berhad-q1-2027-review/Guan-Huat-Seng-Holdings-Berhad-Q1-2027-Highlight-SQ.webp'
 tags: [Guan Huat Seng Holdings Berhad, GHS, 2027-Q1, Consumer, Main Market]
@@ -13,50 +13,44 @@ company_name: "Guan Huat Seng Holdings Berhad"
 bursacore_slug: "0387-ghs"
 ---
 
-# Guan Huat Seng Lifts Profit on Flavouring Mix, But RM3.23 Million Cash Outflow Tests Earnings Quality
+# Guan Huat Seng Lifts Profit on Festive Stockpiling, But Revenue Slips and Cash Turns Negative
 
-KUALA LUMPUR: Guan Huat Seng Holdings Berhad (KL:0387) net profit for the quarter ended Oct 31, 2026 increased by 9.85% to RM1.66 million versus RM1.51 million a year ago. Revenue, however, decreased by 4.55% to RM19.23 million.
+KUALA LUMPUR: Guan Huat Seng Holdings Berhad (KL:0387) booked revenue of RM19.23 million and net profit of RM1.66 million for the first financial quarter ended Oct 31, 2026, with earnings per share of 0.35 sen. The bottom line rose 9.85% year on year, yet the top line contracted 4.55% from RM20.14 million a year earlier, a combination that tells investors more about the quality of the quarter than the headline growth rate does.
 
-Pretax profit increased by 6.40% to RM2.19 million. Basic EPS was 0.35 sen.
+The quarter carried a familiar seasonal signature. Wholesale customers began stocking up ahead of the festive period, lifting sequential revenue 6.25% from RM18.10 million in the immediately preceding quarter and more than doubling pre-tax profit against RM0.99 million. Domestic demand remains the group's anchor: private consumption expenditure grew 4.3% in the third quarter of 2026, and the wholesale and retail trade subsector is projected to keep expanding into 2027 on the back of sustained household spending and tourism-related activity. For a Melaka-based food distributor and retailer, that is a supportive, if unspectacular, backdrop.
 
-Its quarterly report said the economy recorded a growth of 5.5% (data from Bank Negara Malaysia) in the 3rd Quarter of 2026, private consumption increased by 4.3% in the 3rd Quarter of 2026 (data from Bank Negara Malaysia) and the Ministry of Finance forecasts wholesale and retail trade to grow by 4.4% in 2027.
+## Flavouring Mix Holds Gross Margin at 25.1%
 
-For this quarter, as part of a mix change, some customers started to build up their inventory for festive celebration. Thus, our revenue increased by 6.25% to RM19.23 million (previously RM18.10 million). As a result, the pre-tax profit increased by more than 100%.
+Product mix, not volume, is doing the heavy lifting. Flavouring products remained the largest single contributor at RM9.05 million, or 47.07% of turnover, followed by shelf-stable and frozen seafood at RM4.76 million (24.75%), dried food and snacks at RM3.28 million (17.04%) and general grocery at RM2.14 million (11.14%). The year-on-year revenue decline came from softer seafood, dried food, snack and grocery lines, only partly offset by stronger flavouring sales. Gross profit of RM4.83 million translates to a gross margin of 25.1%, a level the group defended despite the thinner top line.
 
-## Flavouring Strength Offsets Seafood and Grocery Slump
+Pre-tax profit of RM2.19 million, up 6.40%, deserves a caveat. Management attributes the improvement chiefly to the absence of roughly RM0.15 million in non-recurring initial public offering listing expenses incurred in the comparative quarter, plus RM0.12 million more in other income. Those two items alone account for more than the entire RM0.13 million increase. Underneath, other operating expenses actually rose on higher depreciation of right-of-use assets, and the effective tax rate of 24.29% still sits above the 24% statutory rate because of non-deductible items including depreciation. Sequentially, though, the improvement is broader: management credits higher revenue, better margins and comparatively lower expenses for the 122.74% jump in pre-tax profit.
 
-The revenue shortfall was narrow but broad-based at once. Shelf-stable and frozen seafood, dried food and snacks, and general grocery all sold less, with only in-house flavouring products moving higher. Gross profit came in at RM4.83 million, a 25.12% margin on the quarter's turnover, and the group's largest product pool, flavouring at RM9.05 million or 47.07% of sales, is precisely where manufacturing value is retained rather than resold.
+## -RM3.23M Operating Outflow Tests Earnings Quality
 
-The earnings improvement, however, was not purely operational. Pre-tax profit benefited from the absence of roughly RM0.15 million in non-recurring initial public offering listing expenses booked in the comparative quarter, plus RM0.12 million more in other income. Those gains were partly offset by higher other operating expenses tied to increased depreciation on right-of-use assets. Below the pre-tax line, a lower effective tax rate of 24.29%, against 26.67% a year earlier, did the rest. Both remain above the 24% statutory rate because of non-deductible items such as depreciation.
+And here is the most important number when it comes to earnings quality. When net profit was RM1.66 million in the past 3 months, net cash generated from operating activities was a negative RM3.23 million. The difference is the working capital story. The inventory position is at RM22.46 million, about 140 days worth of cost of sales at the qtr run rate. Trade receivables are at RM11.39 million, about 54 days worth of sales. Trade payables at RM5.25 million, provide funds for about 33 days worth. Yes, good for the order book with pre-festive customers stockpiling. Not good for cash box. Need to finance the build somewhere somehow.
 
-## -RM3.23M Cash Outflow Tests Earnings Quality
-
-Here is the catch. Against RM1.66 million of accrued profit, the group's discrete-quarter operating cash flow came in at -RM3.23 million. Earnings rose; cash did not follow.
-
-The absorption sits squarely in working capital. Inventory stands at RM22.46 million, roughly 1.2 times the quarter's entire revenue, while trade receivables add RM11.39 million against trade payables of only RM5.25 million. Net trade working capital of RM28.60 million is consuming more cash than the income statement is collecting. The quarter also carried a RM1.18 million distribution outflow for the second interim dividend paid on Oct 30, 2026, though that sits below the operating line.
-
-Solvency is not the immediate concern. Cash and bank balances of RM28.25 million comfortably cover total bank borrowings of RM19.65 million, split RM1.38 million current and RM18.27 million non-current, leaving a net cash cushion of RM8.61 million. Total liabilities of RM28.03 million against RM105.19 million of assets and RM77.15 million of shareholders' equity leave the balance sheet unstrained, and all borrowings are secured and ringgit-denominated. One caveat: that funded debt figure excludes lease obligations, which the interim note does not break out, even as right-of-use depreciation climbs.
+Comfortable with solvency story for the time being. Cash & bank balances are at RM28.25 million versus total bank borrowings at RM19.65 million. Breakdown of the bank borrowings are current RM1.38 million & non-current term loans & hire purchase payables RM18.27 million. All are secured & ringgit borrowings. So, the net cash position is RM8.61 million. With total liabilities at RM28.03 million & shareholders' equity at RM77.15 million. Not the near-term liquidity problem. Another subtraction off the pile with RM1.18 million 2nd interim dividend paid out on Oct 30, 2026. There are 2 melaka construction projects on the horizon for the group now. The crux is can they convert the inventory build into collected receivables before the next capital call?
 
 {{< bursacore_promo >}}
 
-## Distribution Carries 91% of Group Revenue
+## Distribution Carries 91% of Group Turnover
 
-Segmental disclosure points to a heavily skewed revenue base. Distribution of food products contributed RM17.59 million, or 91.47% of the quarter's turnover, with retail of food products accounting for just RM1.64 million, or 8.53%.
+Segmental disclosure confirms how concentrated the business is. The distribution of food products segment contributed RM17.59 million, or 91.47% of group revenue, with retail of food products accounting for just RM1.64 million, or 8.53%. The segmental note discloses revenue by division but not divisional profit, which means investors cannot yet isolate whether the wholesale arm or the retail counters are carrying the group's margin. That opacity is a limitation worth naming.
 
-The interim note discloses revenue by segment rather than divisional profit, so margin concentration cannot be read directly from the filing. That gap matters. A distribution engine of this scale carries the group's fixed warehousing and logistics overhead, while the retail arm, still small, is where incremental outlets and fit-out costs will land first. Whether the retail footprint can build toward meaningful divisional profit, rather than remaining a rounding error inside a wholesale-dominated mix, will shape the group's internal efficiency and cash conversion quality.
+What the mix does reveal is a business leaning hard on wholesale relationships rather than consumer-facing footfall. Retail remains a small, capital-hungry experiment at this scale, and management is preparing to widen it with two additional Klang Valley outlets and one in Johor, the first of which is targeted to open towards the end of 2026 subject to fit-out and operational readiness. Until divisional profitability is disclosed, the consolidated 25.1% gross margin remains the only reliable read on unit economics.
 
-## Melaka Expansion Plans and 0.25 Sen Dividend
+## Melaka Complex Capex and 0.25 Sen Dividend
 
 Management's stated roadmap (Note B3) is capital-intensive and geographically concentrated:
 
-> "To construct a new integrated complex in Melaka, comprising storage facility, product showroom, food processing facility, product development facility and administrative office ... to construct a new Krubong facility in Melaka and relocate the Group's manufacturing operations to the said new facility."
+> "To construct a new integrated complex in Melaka, comprising storage facility, product showroom, food processing facility, product development facility and administrative office... to construct a new Krubong facility in Melaka and relocate the Group's manufacturing operations to the said new facility."
 > — **Guan Huat Seng Holdings Berhad Management**, Bursa Malaysia Filing
 
-The plan also includes two additional Klang Valley retail outlets and one in Johor, with the first Klang Valley store targeted to commence operations towards the end of 2026, alongside a new value-added seafood processing line and an expanded in-house flavouring range. On capital distribution, the group paid a second interim single-tier dividend of 0.25 sen per share, totalling RM1.18 million, in respect of the financial year ended July 31, 2026.
+The group also plans a value-added seafood processing line, an expanded in-house flavouring range, and enhanced offline and online marketing including a new website for one subsidiary. On capital distribution, the 0.25 sen second interim single-tier dividend in respect of the financial year ended July 31, 2026 was declared on Sept 28, 2026 and paid on Oct 30, 2026, absorbing RM1.18 million. No separate dividend was declared for the quarter under review.
 
-Over the next six months, the main tests are whether the Krubong relocation and Melaka complex spend can be absorbed without eroding the RM8.61 million net cash position, and whether the RM22.46 million inventory build converts into collected receivables before the next reporting cycle. Execution on the retail rollout will also show whether the group can diversify away from a distribution mix that leaves 91% of revenue in a single, lower-margin channel.
+Over the next six months, the main tests are straightforward. Watch whether the first Klang Valley outlet opens on schedule, whether the Krubong relocation stays within budget, and, most importantly, whether festive-season inventory converts back into collected cash rather than sitting on the balance sheet. Management projects Malaysian GDP growth of 4.2% to 5.2% in 2027, with services at 5.2% and manufacturing at 4.1%, a supportive but decelerating frame for a distributor whose revenue already slipped year on year.
 
-Guan Huat Seng earned RM1.66 million this quarter, yet spent RM3.23 million in operating cash to do it. With RM22.46 million parked in inventory, the unresolved question is when that stock turns back into collected cash.
+Guan Huat Seng earned RM1.66 million this quarter, yet spent RM3.23 million in operating cash to do it. With two Melaka facilities still to build, the unresolved question is how long the RM28.25 million cash pile stretches once the festive stockpiling starts converting into receivables.
 
 ---
 
