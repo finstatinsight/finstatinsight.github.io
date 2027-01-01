@@ -1,7 +1,7 @@
 ---
-title: "United Malacca Berhad (2593) Q2 2027 Review"
-description: "For the second quarter of financial year 2027 (FY2027) ended Oct 31, 2026, United Malacca Berhad (KL:2593) registered revenue of RM201."
-date: 2027-01-01 20:15:00 +0800
+title: "United Malacca Berhad (2593) Q2 2027 Financial Review"
+description: "United Malacca Berhad (KL:2593) posted a revenue of RM201.97 million and net profit of RM41.11 million in the second quarter ended Oct 31, 2026."
+date: 2027-01-01 20:45:00 +0800
 authors: [chan]
 image: '/posts/united-malacca-berhad-q2-2027-review/United-Malacca-Berhad-Q2-2027-Highlight-SQ.webp'
 tags: [United Malacca Berhad, UMCCA, 2027-Q2, Plantation, Main Market]
@@ -13,44 +13,46 @@ company_name: "United Malacca Berhad"
 bursacore_slug: "2593-umcca"
 ---
 
-# United Malacca Lifts Quarterly Profit 30% on Indonesian Output, But Malaysian Yield Slump Cuts Earnings 25%
+# United Malacca Profit Falls 25% on Malaysian Yield Slide, But Cash Conversion Runs at 1.63x
 
-KUALA LUMPUR: For the second quarter of financial year 2027 (FY2027) ended Oct 31, 2026, United Malacca Berhad (KL:2593) registered revenue of RM201.97 million and a net profit of RM41.11 million, which is an increase of 30% compared with the immediately preceding quarter’s net profit of RM31.72 million, but a decrease of 25% as compared with RM54.48 million registered in the same quarter last year. Profit before tax decreased by 19% to RM53.94 million while profit attributable to the owners decreased by 26% to RM41.20 million. Basic earnings per share was 19.64 sen while the board of directors has declared a dividend of 7.00 sen per share.
+KUALA LUMPUR: United Malacca Berhad (KL:2593) posted a revenue of RM201.97 million and net profit of RM41.11 million in the second quarter ended Oct 31, 2026. Both figures were lower compared to a year earlier. The group's revenue fell by 16% to RM201.97 million from RM240.46 million in the same period of the previous year. Meanwhile, the group registered profit before tax (PBT) of RM53.94 million, a decline of 19%, as well as profit after tax (PAT) of RM41.11 million, down by 25% from RM54.48 million. In comparison to the previous quarter, revenue increased by 12% from RM180.13 million. The group reported a net profit of RM41.11 million, up by 30% from RM31.72 million.
 
-The increase in net profit as compared with the preceding quarter was mainly due to the increase in fresh fruit bunch (FFB) production in the Indonesian estates by 17%. This was also helped by the increase in yield of 14% to 4.92 tonnes/ha, which cushioned the effect of a decrease in FFB production in Malaysia by 18%. Yield also decreased significantly in line with production in Malaysia by 18% to 4.95 tonnes/ha due to the current seasonal low yield situation. Total FFB production at the group level decreased by 10% to 127,445 tonnes while total yield at the group level decreased by 11% to 4.94 tonnes/ha. Group management however noted that there will be pressure on CPO price in 2H FY2027.
+This decline was attributed to the lower production. Group fresh fruit bunch (FFB) production for the quarter declined by 10% to 127,445 tonnes. The group's FFB yield decreased by 11% to 4.94 tonnes per hectare from 5.54 tonnes per hectare. Malaysian production for the quarter declined by 18% to 90,819 tonnes due to the lower yield seasonally. However, Indonesian production increased by 17% to 36,626 tonnes. The average crude palm oil (CPO) price for Malaysia also showed an increase of 4% at RM4,525 per tonne. However, palm kernel (PK) price decreased by 7% to RM3,334 per tonne. Realisation in Indonesia was softer.
 
-## Indonesian Output Offsets Malaysian Yield Slump
+## Malaysian Yield Slide Offsets Firmer CPO Pricing
 
-The volume picture is split down the middle. Malaysian estates produced 90,819 tonnes of FFB, down from 110,084 tonnes a year earlier, on a mature area that barely moved at 18,338 hectares. Indonesia, with 7,439 hectares of mature acreage, lifted output to 36,626 tonnes from 31,323 tonnes. Total planted area stands at 28,481 hectares, including 525 hectares of newly acquired land, of which 431 hectares have had titles transferred and 94 hectares remain pending, with the group already in possession under vendor consent.
+The estate arithmetic is straightforward. Mature acreage in Malaysia edged up to 18,338 hectares from 18,255 hectares, yet FFB yield there collapsed to 4.95 tonnes per hectare from 6.03 tonnes. Immature Malaysian area grew 7% to 1,944 hectares, a reminder that replanting is consuming near-term harvest capacity even as it rebuilds the age profile management keeps pointing to.
 
-Realisations cut both ways. Average CPO pricing for Malaysian operations improved 4% to RM4,525 per tonne, but palm kernel realisation fell 7% to RM3,334 per tonne. Indonesian CPO averaged RM3,504 per tonne, down 5%, with PK at RM3,037 per tonne, down 10%. EBITDA of RM67.10 million was 22% lower year on year, though 14% above the preceding quarter, and depreciation held broadly flat at RM15.81 million.
+Indonesia moved the other way. Mature area there reached 7,439 hectares, yield improved 14% to 4.92 tonnes per hectare, and output rose 17%, though realised CPO pricing fell 5% to RM3,504 per tonne and PK pricing dropped 10% to RM3,037. Below the EBITDA line, the quarter carried more help than the prior year: fair value gains on short-term funds more than doubled to RM2.14 million, net fair value changes on biological assets rose 55% to RM1.03 million, the net foreign exchange loss narrowed to RM1.44 million from RM4.77 million, and interest expense fell to RM0.03 million from RM0.58 million. Interest income, however, halved to RM0.87 million.
 
-## 1.63x Cash Conversion Backs 7 Sen Dividend
+## RM66.97 Million Cash Flow, Net Cash Intact
 
-Cash generation is the strongest part of the story. Cumulative six-month operating cash flow of RM85.71 million exceeded the RM72.83 million in YTD net profit, and the derived discrete quarter figure of RM66.97 million compares with RM41.11 million of quarterly profit, a conversion ratio of 1.63x. Trade payables of RM71.22 million also exceed trade receivables of RM60.96 million, meaning creditors are funding part of the estate cycle rather than the group financing it. Inventory sits at RM64.21 million.
+Cumulative six-month operating cash flow of RM85.71 million against six-month net profit of RM72.83 million puts year-to-date cash conversion at 1.18x. The discrete second quarter is stronger still: derived operating cash flow of RM66.97 million against RM41.11 million of quarterly net profit, a 1.63x conversion ratio. Working capital is doing the heavy lifting rather than draining it, with trade payables of RM71.22 million sitting RM10.26 million above trade receivables of RM60.96 million, so creditor terms are effectively financing part of the harvest cycle. Inventory stands at RM64.21 million.
 
-That liquidity matters more than usual with pricing headwinds flagged. Cash and bank balances of RM71.32 million sit against funded bank borrowings of just RM1.95 million, split RM0.85 million short-term and RM1.10 million long-term, leaving net cash of RM69.37 million. Notes B7 and B9 confirm no borrowings or debt securities outstanding at quarter end. Total assets of RM1,866.77 million carry only RM266.69 million of liabilities, so shareholders' equity of RM1,600.07 million represents roughly 86% of the balance sheet. Non-operating lines helped too: fair value gains on short-term funds more than doubled to RM2.14 million, interest expense fell 94% to RM0.03 million, and the net foreign exchange loss narrowed to RM1.44 million from RM4.77 million.
+The catch is cash tax. Current tax expense for the quarter was RM12.72 million, lifting total quarterly tax to RM12.84 million, while the six-month charge reached RM26.33 million after a RM4.16 million deferred tax provision. Management notes the year-to-date effective rate ran above the statutory rate because of expenses that are not deductible for tax purposes. That is real cash leaving the estate accounts, not an accounting entry.
+
+Solvency is not the question. Cash and bank balances of RM71.32 million sit against bank borrowings of RM1.95 million, split between RM0.85 million short-term and RM1.10 million long-term, leaving net cash of RM69.37 million. Notes B7 and B9 confirm no debt securities outstanding as at Oct 31, 2026. Against total assets of RM1,866.77 million and total liabilities of RM266.69 million, shareholders' equity of RM1,600.07 million gives the group ample cushion to fund field spending without touching banking facilities.
 
 {{< bursacore_promo >}}
 
-## Malaysia Still Delivers Two-Thirds of Profit
+## Indonesia Lifts 41% of Group EBITDA
 
-Segmental reporting shows how concentrated the earnings base remains. Malaysian operations contributed RM36.04 million of profit before tax, 67% of the group total, but that was down 35% from RM55.52 million a year ago and up 49% from RM24.26 million in the preceding quarter. At the operating breakdown level, Malaysian estates delivered RM45.06 million against Indonesia's RM22.03 million, with the Indonesian contribution up 15% year on year.
+Division-level reporting shows how narrow the earnings base has become. Malaysian operations contributed RM36.04 million of segmental profit before tax, down 35% from RM55.52 million a year earlier, while Indonesian operations delivered RM16.62 million, up 11% from RM14.98 million. Investment holding swung to a RM1.21 million contribution from a RM3.54 million loss, and the associate added RM0.08 million.
 
-The investment holding segment turned in RM1.21 million, swinging from a RM3.54 million drag a year earlier, and the associate added RM0.08 million. Tax remains a second-order watchpoint: the current quarter carried RM12.84 million of tax expense, in line with the statutory rate, while the YTD charge of RM26.33 million ran above statutory because of non-deductible expenses. With two-thirds of profit still tied to Malaysian acreage, the yield recovery in those estates will decide whether the sequential rebound holds.
+On an EBITDA basis, Malaysian estates generated RM45.06 million, down 32%, while Indonesian estates produced RM22.03 million, up 15%, for a group total of RM67.10 million. Indonesia now supplies 41% of group EBITDA on 29% of total planted area, a structural shift worth watching. Sequentially, Malaysian segmental profit jumped 49% from RM24.26 million even as Indonesian profit fell 17% from RM19.97 million. The land bank also carries a small title overhang: of 525 hectares of newly acquired land, 431 hectares have been transferred and 94 hectares remain pending, though the group has taken possession with the vendor's consent.
 
-## Cautious Outlook and 7 Sen Dividend
+## Cautious Outlook, 7 Sen Dividend
 
-Management's commentary (Note B3) is measured, with the Malaysian seasonal trend and softer pricing both acknowledged:
+Management's commentary (Note B3) is candid about the second-half setup:
 
-> "The Group expects FFB production to remain stable in the financial year ending 30 April 2027 ("FY 2027"), supported by a better age profile of the plantations and continued improvements in operational efficiency. However, FFB production in the Malaysian estates may be lower compared to the preceding financial year due to seasonal low yield trend, the higher FFB production from Indonesian estates is expected to offset the shortfall."
+> "The Group anticipates downward pressure on CPO prices in the second half of the financial year. Assuming foreign exchange exposure holds, the Group expects satisfactory results for FY 2027."
 > — **United Malacca Berhad Management**, Bursa Malaysia Filing
 
-The board declared a dividend of 7.00 sen per share for the quarter. Management's stated priorities are labour productivity, mechanisation initiatives, cost efficiency and higher oil extraction rates, a necessary response given that depreciation of RM15.81 million consumes roughly a quarter of EBITDA and points to maintenance-heavy reinvestment rather than expansion spending.
+The board declared a dividend of 7.00 sen per share for the quarter under review, against basic earnings per share of 19.64 sen. Management expects FFB production to hold steady in FY2027 on a better age profile and improved operational efficiency, with Malaysian output likely lower on seasonal yield trends and Indonesian volumes offsetting the shortfall. Stated priorities are labour productivity, mechanisation, cost efficiency and oil extraction rates.
 
-For investors, the main tests over the next six months are whether Indonesian output can keep absorbing the Malaysian shortfall through the seasonal trough, how quickly CPO price pressure erodes the RM4,525 per tonne realisation achieved this quarter, and whether the 1.63x cash conversion holds once payables normalise. Clearing the 94 hectares of pending title transfer would also remove a small but real land-tenure overhang.
+For investors, the main tests over the next six months are whether Indonesian yields can hold near 4.92 tonnes per hectare as Malaysian estates absorb the seasonal dip, whether the payables cushion holds if CPO pricing softens as guided, and whether the 7 sen distribution rate survives a weaker second half. Execution on mechanisation and cost-containment targets will decide whether current division-level margins mark a durable floor or a cyclical high.
 
-United Malacca collected RM85.71 million in operating cash over the half, yet earned RM41.11 million in the quarter alone. The cash is real, but with management guiding to softer CPO prices, the open question is whether that cushion survives the second half.
+United Malacca collected RM85.71 million in operating cash over six months on RM72.83 million of accounting profit, yet earned 25% less than a year ago. The cash is real. The question is whether it is the last of the cycle's money.
 
 ---
 
