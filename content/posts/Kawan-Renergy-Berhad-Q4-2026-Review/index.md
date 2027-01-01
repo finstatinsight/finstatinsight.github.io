@@ -1,7 +1,7 @@
 ---
 title: "Kawan Renergy Berhad (0307) Q4 2026 Financial Review"
-description: "Kawan Renergy Berhad (KL:0307) posted a net loss of RM24.96 million in the financial quarter ended Oct 31, 2026 (4Q of the current financial year), compared."
-date: 2026-12-31 16:22:00 +0800
+description: "Kawan Renergy Berhad (KL:0307) swung to a net loss of RM24.95 million for the financial quarter ended Oct 31, 2026, against a profit of RM6."
+date: 2027-01-01 19:07:00 +0800
 authors: [chan]
 image: '/posts/kawan-renergy-berhad-q4-2026-review/Kawan-Renergy-Berhad-Q4-2026-Highlight-SQ.webp'
 tags: [Kawan Renergy Berhad, KENERGY, 2026-Q4, Energy Oil Gas, Main Market]
@@ -13,56 +13,44 @@ company_name: "Kawan Renergy Berhad"
 bursacore_slug: "0307-kenergy"
 ---
 
-# Kawan Renergy Slumps to RM24.96 Million Quarterly Loss on Sabah Delay Charges, But RM102.5 Million Orderbook Intact
+# Kawan Renergy Slides to RM24.95 Million Net Loss on Sabah Delay Charges, But RM102.5 Million Orderbook Holds
 
-KUALA LUMPUR: Kawan Renergy Berhad (KL:0307) posted a net loss of RM24.96 million in the financial quarter ended Oct 31, 2026 (4Q of the current financial year), compared with a positive figure a year ago as revenue dipped 39.2% to RM25.93 million.
+KUALA LUMPUR: Kawan Renergy Berhad (KL:0307) swung to a net loss of RM24.95 million for the financial quarter ended Oct 31, 2026, against a profit of RM6.39 million in the corresponding quarter a year earlier. Revenue for the quarter fell 39.2% to RM25.93 million from RM42.67 million, and the group's gross margin inverted entirely, with cost of sales exceeding the top line to produce a gross loss of RM28.34 million. Loss per share came in at -4.54 sen.
 
-The group posted a gross loss of RM28.34 million as well as loss before tax of RM33.07 million versus the RM8.10 million profit before tax for the corresponding period last year.
+The quarter is a stress test of a thesis that has attracted capital into Malaysian energy transition contracting for the past two years. Building power plants and co-generation facilities is capital-hungry, contract-heavy work delivered on fixed prices over long cycles, and the filing shows what happens when a single project slips. Delay costs, liquidated ascertained damages and scope creep landed in one quarter with enough force to erase the profit the group had booked across the first nine months of the financial year.
 
-Basic loss per share was -4.54 sen.
+## Sabah Delay Charges Erase Gross Margin
 
-Write offs are in a project delivery business, not commodity business.
+Gross loss of RM28.34 million on revenue of RM25.93 million translates into every ringgit billed being exceeded by the direct project costs in the quarter. Loss before tax came in at RM33.07 million, which is RM41.2 million worse than the RM8.10 million profit in the corresponding quarter a year ago.
 
-The management explained that there are three distinct pressures that led to the net loss. There is the anticipated delay in completing a power plant project in Sabah which has seen additional costs and liquidated ascertained damages (LAD) being factored in.
+There are three key contributing factors to the adverse quarter, according to management. Firstly, there is anticipated delay to the completion of a power plant project in Sabah. The group has estimated costs to be incurred during the prolonged project period in addition to liquidated ascertained damages incurred. It has also incurred cost overruns due to additional scope of works not originally in the agreement and additional manpower needed. Management is working with the main contractor for recoverability. Secondly, the group saw an asset disposal loss as I Precision Sdn Bhd downsized. Thirdly, the increase in freight, fuel and wages due to geopolitical concerns in the Middle East resulted in higher project costs across the board. An income tax credit of RM6.36 million brought the after-tax loss down to RM26.71 million.
 
-Then there was the downsizing of subsidiary I Precision Sdn Bhd (IPSB) which led to loss from disposal of assets.
+## Cash Burn Mirrors Loss, Net Cash Thin
 
-Finally, there are high transportation, labour and material costs for certain projects. This is reflected in the freight and fuel charges and also wage hikes due to geopolitical tensions in the Middle East ongoing.
+Cumulative operating cash flow for the 12 months to Oct 31, 2026 stood at -RM18.90 million, against a cumulative loss after tax of RM19.80 million. Backing out the prior quarters, the discrete fourth quarter consumed RM13.78 million in operating cash. The uncomfortable read is the proximity of the two figures. A loss driven by provisions, delay charges and a disposal loss would normally burn less cash than it reports, since much of the charge is non-cash. Here, cash is leaving the business at almost the same rate the accounts are writing it down.
 
-## Sabah Delay And LAD Sink Gross Margin
-
-Story is the margin hit. Revenue of RM25.93 million led to a gross loss of RM28.34 million. Thus, the direct project costs were in the order of RM54.27 million vis-a-vis billing of the quarter. In the previous year, a revenue of RM42.67 million led to a gross profit of RM10.14 million. It was a similar abrupt change when you compare to previous quarter. Thus, previous quarter gross profit of RM6.34 million suddenly led to a gross loss of RM28.34 million, i.e. a variance of RM34.68 million.
-
-This is no one-off hit. It's because of the revenue mix. Top line revenue hit from renewable energy, co-generation plant reduced RM18.6 million (the biggest negative driver) which is partially offset by growth in industrial process equipment, industrial process plants. Delay costs for extended project schedule aren't just a margin-squeezing problem. It is a cash burning problem and a management-attention-demanding problem at the same time. And the recovery of these additional costs is still subject to discussions with the main contractor; not variation order signed.
-
-## RM13.78 Million Quarterly Cash Burn, Thin Net Cash
-
-Cumulative operating cash flow for the 12 months to Oct 31, 2026 stood at -RM18.90 million, against a full-year loss before tax of RM21.73 million. Backing out the first nine months, the derived discrete fourth-quarter outflow was -RM13.78 million, which means roughly 73% of the year's cash burn landed in the final quarter alone.
-
-The balance sheet still clears the near-term test, but with little room to spare. Cash and bank balances of RM18.11 million sit against total loans and borrowings of RM16.44 million, leaving net cash of RM1.67 million. Total assets were RM149.06 million against total liabilities of RM62.41 million, with shareholders' equity of RM86.65 million. The composition of that debt has shifted, though. Invoice financing more than doubled to RM10.81 million from RM5.27 million a year earlier, and now accounts for two-thirds of all borrowings, all of it current. Lease liabilities rose to RM3.61 million from RM1.69 million.
-
-Working capital tells the same story from another angle. Trade receivables of RM30.20 million are being financed rather than collected, while trade payables of RM38.69 million exceed them. Inventory is a modest RM2.37 million, so the absorption is happening upstream in the debtor book and in unbilled project positions, not in stock. The tax line offers partial relief: a RM6.36 million credit in the quarter, and a RM1.93 million credit for the full year, driven by the recognition of RM2.0 million in deferred tax assets. That recognition presumes future taxable profits, an assumption the group must now earn back.
+Working capital offers the explanation. Trade receivables of RM30.20 million sit against trade payables of RM38.69 million, with inventory at just RM2.37 million, a structure typical of contract-based delivery where milestone billings lag certification. Invoice financing more than doubled to RM10.81 million from RM5.27 million a year earlier, a sign the group is pulling forward customer invoices to fund project spend. On solvency, the position remains intact but thin: cash and bank balances of RM18.11 million cover total borrowings of RM16.44 million, leaving net cash of RM1.67 million. Total liabilities of RM62.41 million against shareholders' equity of RM86.65 million keep gearing low, and short-term borrowings of RM12.34 million are fully covered by cash on hand.
 
 {{< bursacore_promo >}}
 
-## Equipment Carries Revenue, Renewables Collapse
+## Equipment Revenue Carries 66.8% of Turnover
 
-Segment disclosure for the quarter shows industrial process equipment contributing RM17.3 million, or 66.8% of total revenue, with renewable energy and co-generation plants at RM4.9 million, or 18.8%. Industrial process plants made up the balance. The renewable line, historically the group's growth engine, contracted by RM18.6 million and dragged the consolidated result with it.
+Its revenue has changed significantly. 66.8% of its quarterly revenue (RM17.3 million) came from the supply of industrial process equipment. 18.8% of its quarterly revenue (RM4.9 million) came from its renewable energy and co-generation plant. The rest is industrial process plants. There is a year on year drop of RM18.6 million in renewable energy and co-generation. It's the biggest culprit for revenue shortfall. It is mitigated by higher revenue from equipment and process plants.
 
-The concentration matters for cash quality. With two-thirds of turnover sitting in a single equipment segment, division-level margins rather than consolidated headline figures will determine whether the group can self-fund through the downturn. Non-controlling interests absorbed RM1.75 million of the quarterly loss, taking the full-year share to RM3.40 million, so part-owned subsidiaries have been loss-making in both periods. Whether the equipment franchise can carry the group through project-delivery losses without support from the renewable segment is the internal efficiency question investors should press.
+The segmental note for the quarter doesn't give the profitability of the different divisions. So it's the revenue mix and the cost discussion that we have to use to work out the extent of the damage. Which means that it's probably a case of equipment supply maintaining the volume and project delivery eating the losses within the group. It will depend on whether equipment supply will be able to make margin on its own or it's just the one with the least amount of damage in a portfolio that's still heavily skewed towards long cycle plant delivery, to determine how fast the group can get to breakeven.
 
 ## RM102.5 Million Orderbook, No Dividend
 
-Management comments (Note B3) indicates a focus on energy transition and digital infrastructure build-out in the medium term.
+Management's commentary (Note B3) leans on the structural demand story rather than the quarter's numbers:
 
 > "The prospects of the Group are promising, taking into consideration the strengths on renewable energy and power generating solution. The Group has capitalised on these emerging opportunities by securing a major data center project and will continue collaborating with strategic partners to leverage its strengths in renewable energy and power generating solutions."
- >_Kawan Renergy Berhad Management,_ Bursa Malaysia filing
+> — **Kawan Renergy Berhad Management**, Bursa Malaysia Filing
 
-This references National Energy Transition Roadmap, specifically the target renewable energy capacities for 2025 31%, 2035 40%, 2050 70% and also the inflow of foreign direct investment for Malaysia's data center industry. Orderbook as at Oct 31, 2026 RM102.5 million. No dividend proposed/declared for this quarter (Note B11).
+The orderbook stood at RM102.5 million as at Oct 31, 2026, equivalent to roughly 63% of the RM162.66 million recognised over the full financial year. That is work in hand, but not a cushion large enough to absorb another project of Sabah's scale slipping. No dividend was proposed or declared for the quarter (Note B11).
 
-If this quarter is the trough or the trend, it'll be determined over the next 6 months by (1) results of negotiation with Sabah main contractor to recover delay and LAD costs, (2) how well the receivable book (RM30.20 million) gets converted into cash without further reliance on invoice financing; and (3) whether the newly secured data center project will be delivered at contracted margin without the Sabah cost fiasco.
+Over the next six months, the main tests are whether the Sabah costs are recovered from the main contractor or written off, how much further invoice financing is drawn to keep projects moving, and whether the RM102.5 million orderbook converts into cash-generative delivery rather than another round of delay charges. The deferred tax assets of RM2.0 million recognised in the year's tax credit also imply management expects future taxable profit; that assumption will be tested in the first-half results.
 
-Even though Kawan Renergy has quarterly loss RM24.96 million and RM102.5 million orderbook, but the whole net cash buffer is only RM1.67 million. Orderbook exists, but the question is will it get converted to cash before the balance sheet runs out of patience.
+Kawan Renergy closes its financial year with a RM102.5 million orderbook and RM162.66 million of revenue, but only RM1.67 million of net cash to fund the delivery. The order book is real, and so is the burn. The unresolved question is which of the two runs out first.
 
 ---
 
