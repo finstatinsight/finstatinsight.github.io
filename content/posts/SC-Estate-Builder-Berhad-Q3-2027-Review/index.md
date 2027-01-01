@@ -1,7 +1,7 @@
 ---
 title: "SC Estate Builder Berhad (0109) Q3 2027 Financial Review"
-description: "KUALA LUMPUR (Dec 31): SC Estate Builder Berhad (KL:0109) posted an 159% increase in profit before tax to RM1.39 million and net profit of RM1."
-date: 2026-12-31 15:58:00 +0800
+description: "KUALA LUMPUR (Dec 31): SC ESTATE BUILDER BERHAD (KL:0109) reported revenue of RM18.98 million and net profit of RM1."
+date: 2027-01-01 17:37:00 +0800
 authors: [chan]
 image: '/posts/sc-estate-builder-berhad-q3-2027-review/SC-Estate-Builder-Berhad-Q3-2027-Highlight-SQ.webp'
 tags: [SC Estate Builder Berhad, SCBUILD, 2027-Q3, Plantation, Main Market]
@@ -13,50 +13,46 @@ company_name: "SC Estate Builder Berhad"
 bursacore_slug: "0109-scbuild"
 ---
 
-# SC Estate Builder Lifts Quarterly Profit 159% on Materials Trading, But Nine-Month Cash Flow Stays Negative
+# SCBUILD Lifts Quarterly Profit 159% on Building Materials Trading, But Receivables Drain Cash
 
-KUALA LUMPUR (Dec 31): SC Estate Builder Berhad (KL:0109) posted an 159% increase in profit before tax to RM1.39 million and net profit of RM1.38 million in its third quarter of the financial year ending Jan 31, 2026, ended Oct 31. The corresponding quarter last year had a profit before tax of RM536,000.
+KUALA LUMPUR (Dec 31): SC ESTATE BUILDER BERHAD (KL:0109) reported revenue of RM18.98 million and net profit of RM1.38 million for the quarter ended 31 October 2026, with profit before tax climbing 159% to RM1.39 million from RM0.54 million a year earlier. Top-line growth was steep, up 149% year on year and ahead of the RM14.87 million booked in the preceding quarter.
 
-Revenue during the quarter under review (3QFY2026) surged 111% to RM18.98 million from RM7.62 million a year ago. The group reported basic earnings per share of 0.03 sen.
+The Kedah-based contractor attributes the surge to trading of building materials rather than to heavier construction progress. That distinction matters. Revenue nearly tripled while gross profit rose only 57%, and over nine months the group's gross profit actually shrank to RM4.68 million from RM5.36 million on an 85% larger revenue base. The quarter's headline strength sits on a thinner margin than the one it replaced.
 
-For 9M ended Oct 31, 2026, the group saw a 85% jump in cumulative revenue to RM45.05 million, but its profit before tax dropped 5% to RM3.39 million, while its net profit was RM3.38 million.
+## Revenue Jumps 149%, Gross Margin Compresses
 
-As explained under Note B1, almost the entire jump in the group's revenue is due to an increase in the trading of building material, which is a lower margin and higher turnover activity. This activity has lowered the earnings mix of the group while increasing the base revenue.
+Quarterly gross margin fell to 10.37% from 16.46% in the year-ago quarter, and the nine-month figure of 10.39% compares with 22.01% a year earlier. Cost of sales rose 167% for the quarter against a 149% revenue increase, the arithmetic signature of a mix shift toward lower-margin materials supply work. Management's own explanation in Note B1 points squarely at trading of building materials as the driver of both the current quarter and the cumulative period.
 
-## Materials Trading Lifts Revenue, Squeezes Margins
+Cost discipline elsewhere partly offset the squeeze. Operating expenses for the quarter edged up 12% to RM579,000, but the nine-month figure fell 29% to RM1.29 million, and finance costs remain immaterial at RM2,000 for the quarter. With an effective tax rate of 0.0% (Note B5), pre-tax profit passes almost untouched to shareholders, producing basic earnings of 0.03 sen per share. Sequentially, profit before tax improved to RM1.39 million from RM1.22 million in the July quarter.
 
-The mix shift is visible in the cost line. Cost of sales jumped 167% to RM17.01 million, outpacing revenue growth of 149%, and gross profit of RM1.97 million implies a gross margin of 10.4% against 16.5% in the corresponding quarter last year. Across nine months the compression is starker: gross profit fell to RM4.68 million from RM5.36 million on revenue that was 85% higher, taking the period margin down to 10.4% from 22.0%.
+## -RM2.23M Cash Outflow Tests Earnings Quality
 
-What held the quarterly profit line intact was overhead discipline rather than pricing power. Operating expenses for the quarter rose a modest 12% to RM579,000, while nine-month operating expenses actually fell 29% to RM1.29 million. Sequentially, revenue improved to RM18.98 million from RM14.87 million in the preceding quarter, with profit before tax edging up to RM1.39 million from RM1.22 million. Finance costs remain immaterial at RM2,000 for the quarter, and Note B5 confirms statutory tax provisions applied under MFRS 112 with no audit disputes reported.
+The nine-month cash flow statement is where the story turns. Cumulative operating cash flow for the period stands at -RM2.23 million against nine-month net profit of RM3.38 million, a conversion gap of RM5.61 million. Stripping out the first half, the discrete third quarter generated RM0.80 million in operating cash against RM1.38 million of quarterly profit, a 0.58x conversion ratio. Directionally better than the cumulative position, but still short of what the income statement implies.
 
-## Receivables Swell, Nine-Month Operating Cash Turns Negative
+The culprit is trade receivables, which swelled to RM18.48 million from RM10.60 million at the 31 January 2026 financial year end, a 74% increase that absorbed roughly RM7.87 million of liquidity. That balance now equals about 112 days of sales. Cash and bank balances fell to RM1.68 million from RM3.87 million over the same span.
 
-The catch lies in collection. Trade receivables ballooned to RM18.48 million from RM10.60 million at the previous financial period end of Jan 31, 2026, an increase of RM7.87 million in nine months. That balance now equals roughly 97% of a full quarter's revenue and consumes close to 31% of the group's RM60.26 million asset base.
-
-Measured properly under MFRS 134, cumulative operating cash flow for the nine months was negative RM2.23 million against nine-month net profit of RM3.38 million. Stripping out the first half, the discrete third quarter generated an estimated RM0.80 million in operating cash against RM1.38 million of quarterly profit, a conversion ratio of 0.58x. Trade payables of RM3.70 million cover barely a fifth of the receivable balance, leaving the working-capital gap funded from the group's own reserves.
-
-Solvency is not the immediate concern. Cash and bank balances stand at RM1.68 million, down from RM3.87 million at January, a drawdown closely tracking the nine-month operating outflow. Funded bank borrowings are nil on both short-term and long-term books, and Note B7 confirms no issuances, cancellations or repayments of debt securities during the quarter. Total liabilities of RM8.11 million sit against RM60.26 million of assets and RM52.15 million of shareholders' equity, leaving a clean net cash position of RM1.68 million. The cushion is real but thin, and it is doing the work that receivable collections should be doing.
+Solvency is not the immediate concern. The group carries no bank borrowings, short-term or long-term, leaving total liabilities of RM8.11 million against RM52.15 million in shareholders' equity and a clean net cash position of RM1.68 million. Inventory sits at RM4.03 million and trade payables at RM3.70 million. What the balance sheet cannot absorb is another cycle of receivables build, since a RM1.68 million cash reserve is thin cover for a company of this asset scale.
 
 {{< bursacore_promo >}}
 
-## Trading Segment Carries Nil Reported Revenue
+## Building Materials Trading Drives Entire Top Line
 
-Divisional disclosure offers little traction this quarter. The Note A8/A9 segmental table records nil revenue and nil profit for the trading of building materials line, even as Note B1 names that same activity as the sole driver of the group's revenue expansion. The consolidated RM18.98 million therefore sits effectively unattributed at divisional level, and investors cannot track division-level margins to determine whether cash generation is concentrated in one unit or spread across operating subsidiaries.
+The segmental note carries a single operating line, trading of building materials, with no separately disclosed profit contribution. That is a disclosure gap in itself. Investors cannot isolate from the interim report how much of the RM18.98 million quarter came from materials supply versus construction contract work, nor whether the group's construction subsidiaries are contributing margin at all.
 
-That gap matters more than usual for a group of this size. The prospective value sits in the development pipeline rather than the reported accounts: the September 2025 joint venture between SC Estate Energy Sdn Bhd and Vanguard North Sdn Bhd over four parcels in Kubang Pasu, Kedah, carrying an estimated gross development value of RM663.0 million, lifted the group's stated orderbook to RM747.0 million. None of that has yet converted into billed revenue at a scale visible in these numbers.
+What the consolidated numbers do suggest is that the higher-margin construction activity that underpinned the 22.01% nine-month gross margin a year ago has been diluted by trading volume. Total assets of RM60.26 million against RM52.15 million in equity leaves a narrowly levered balance sheet, but one whose earnings quality now rests on a single, undifferentiated revenue stream. Until divisional profitability is broken out, the durability of the current margin remains an assumption rather than a finding.
 
-## Hotel Acquisition Stalls, No Dividend Declared
+## Sentosa Hotel Deal Stalls, No Dividend
 
-Management's commentary in Note B3 remains anchored on the Sentosa Club Hotel transaction announced in January 2026, a 25% equity stake acquired for RM18.79 million and settled through redeemable convertible preference shares:
+Management's outlook in Note B3 remains anchored on two pending corporate exercises, both still awaiting completion.
 
 > "The proposed acquisition is undertaken to diversify the Group's business portfolio into the property investment sector, enhance its long-term earnings potential, as well as to establish the Group's future headquarters within the property."
-> — **SC Estate Builder Berhad Management**, Bursa Malaysia Filing
+> — **SC ESTATE BUILDER BERHAD Management**, Bursa Malaysia Filing
 
-Progress on the circular has slipped repeatedly. Bursa Malaysia Securities granted successive extensions for submission of the draft combined circular, the latest to Dec 30, 2026, and on Dec 17, 2026 the company applied for a further extension to March 30, 2027. No dividend was declared or paid during the quarter under review, per Note B11.
+The RM18.79 million acquisition of a 25% stake in Sentosa Club Hotel Sdn. Bhd., to be settled in redeemable convertible preference shares, has now drawn repeated extensions from Bursa Malaysia for the draft combined circular. The latest ran to 30 December 2026, and on 17 December the company applied for a further extension to 30 March 2027. Separately, the Kubang Pasu joint venture in Kedah, with a gross development value of RM663.00 million, is meant to lift the group's orderbook to RM747.00 million.
 
-The main tests over the next six months are straightforward: whether the combined circular is finally lodged and the preference share issuance completed, how quickly the RM18.48 million receivable book converts into collected cash, and whether the Kedah orderbook begins showing up as certified progress billings rather than announcements. Until receivables turn, the group's nil-borrowing balance sheet is carrying a working-capital burden that operating cash should be absorbing.
+No dividend was proposed or declared for the quarter. Over the next six months, the main tests are whether the combined circular finally clears, whether the RM747.00 million orderbook converts into certified billings rather than announcements, and whether the RM18.48 million receivables balance begins to collect. Net assets rose to RM52.15 million from RM48.77 million, entirely on retained profit, which underlines how little else has moved.
 
-SCBUILD earned RM3.38 million over nine months, yet spent RM2.23 million in operating cash to do it. The profit is real, but the unresolved question is whether RM18.48 million of trade receivables will ever be collected.
+SCBUILD booked RM18.98 million in revenue this quarter, yet ended it with RM1.68 million in the bank and RM18.48 million owed to it. The growth is real, but the unresolved question is whether anyone intends to pay.
 
 ---
 
