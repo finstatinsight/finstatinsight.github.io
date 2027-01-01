@@ -1,15 +1,15 @@
 ---
-title: "ended Oct 31, 2026, United Malacca Berhad (2593) Q2 2027 Review"
+title: "United Malacca Berhad (2593) Q2 2027 Review"
 description: "For the second quarter of financial year 2027 (FY2027) ended Oct 31, 2026, United Malacca Berhad (KL:2593) registered revenue of RM201."
 date: 2027-01-01 20:15:00 +0800
 authors: [chan]
-image: '/posts/ended-oct-31-2026-united-malacca-berhad-q2-2027-review/Ended-Oct-31-2026-United-Malacca-Berhad-Q2-2027-Highlight-SQ.webp'
-tags: [ended Oct 31, 2026, United Malacca Berhad, UMCCA, 2027-Q2, Plantation, Main Market]
+image: '/posts/united-malacca-berhad-q2-2027-review/United-Malacca-Berhad-Q2-2027-Highlight-SQ.webp'
+tags: [United Malacca Berhad, UMCCA, 2027-Q2, Plantation, Main Market]
 tags_color: '#a0611aff'
 layout: post
 stock_code: "2593"
 ticker: "UMCCA"
-company_name: "ended Oct 31, 2026, United Malacca Berhad"
+company_name: "United Malacca Berhad"
 bursacore_slug: "2593-umcca"
 ---
 
