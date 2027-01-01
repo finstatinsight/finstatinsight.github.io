@@ -1,15 +1,15 @@
 ---
-title: "or the financial year ending 31 October 2026, BABA Eco Group Berhad (0"
+title: "BABA Eco Group Berhad financial performance year ending 31 October 2026"
 description: "For the financial year ending 31 October 2026, BABA Eco Group Berhad (KL:03012) posted positive results for the Group, with revenue of RM32.71 million (vs."
 date: 2027-01-01 19:01:00 +0800
 authors: [chan]
-image: '/posts/or-the-financial-year-ending-31-october-2026-baba-eco-group-berhad-q4-2026-review/Or-The-Financial-Year-Ending-31-October-2026-BABA-Eco-Group-Berhad-Q4-2026-Highlight-SQ.webp'
-tags: [or the financial year ending 31 October 2026, BABA Eco Group Berhad, BABA, 2026-Q4, Consumer, Main Market]
+image: '/posts/baba-eco-group-berhad-q4-2026-review/BABA-Eco-Group-Berhad-Q4-2026-Highlight-SQ.webp'
+tags: [BABA Eco Group Berhad, BABA, 2026-Q4, Consumer, Main Market]
 tags_color: '#a0611aff'
 layout: post
 stock_code: "03012"
 ticker: "BABA"
-company_name: "or the financial year ending 31 October 2026, BABA Eco Group Berhad"
+company_name: "BABA Eco Group Berhad"
 bursacore_slug: "03012-baba"
 ---
 
