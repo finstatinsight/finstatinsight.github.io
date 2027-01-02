@@ -425,3 +425,10 @@ html[dark] .bursacore-promo {
   border-color: rgba(45, 212, 191, 0.25);
   background: linear-gradient(135deg, rgba(15, 118, 110, 0.16), rgba(37, 99, 235, 0.1));
 }
+
+/* Home Latest Posts footer link */
+.section__footer {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 8px;
+}
